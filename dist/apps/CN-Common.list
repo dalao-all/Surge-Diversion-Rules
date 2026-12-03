@@ -1,9 +1,9 @@
 # NAME: CN-Common — 国内通用基础设施（无法归属单一 App：Sukka domestic/direct、企业内网等）
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-01
+# BUILT: 2026-12-03
 # SUGGESTED POLICY: DIRECT
 # SOURCES: v4common | custom
-# COUNT: DOMAIN=39 DOMAIN-SUFFIX=628 DOMAIN-KEYWORD=9 DOMAIN-WILDCARD=1 TOTAL=677
+# COUNT: DOMAIN=40 DOMAIN-SUFFIX=630 DOMAIN-KEYWORD=9 DOMAIN-WILDCARD=1 TOTAL=680
 # NOTE: 国内 App；cn.list 中没有任何 App 归属的条目；v2fly 仅取非 @!cn 条目
 DOMAIN,www.intel.cn
 DOMAIN,lv.queniujq.cn
@@ -13,6 +13,7 @@ DOMAIN,instant.arubanetworks.com
 DOMAIN,setmeup.arubanetworks.com
 DOMAIN,repeater.asus.com
 DOMAIN,router.asus.com
+DOMAIN,challenges.cloudflare-cn.com
 DOMAIN,hotspot.cslwifi.com
 DOMAIN,i.dell.com
 DOMAIN,console.gl-inet.com
@@ -116,6 +117,7 @@ DOMAIN-SUFFIX,elseviercdn.cn
 DOMAIN-SUFFIX,email.cn
 DOMAIN-SUFFIX,flyme.cn
 DOMAIN-SUFFIX,gaokao.cn
+DOMAIN-SUFFIX,goproxy.cn
 DOMAIN-SUFFIX,gov.cn
 DOMAIN-SUFFIX,guancha.cn
 DOMAIN-SUFFIX,huanqiucdn.cn
@@ -441,6 +443,7 @@ DOMAIN-SUFFIX,saxyit.com
 DOMAIN-SUFFIX,scopus.com
 DOMAIN-SUFFIX,segmentfault.com
 DOMAIN-SUFFIX,sevencdn.com
+DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,shifen.com
 DOMAIN-SUFFIX,sifou.com
 DOMAIN-SUFFIX,skyey2.com

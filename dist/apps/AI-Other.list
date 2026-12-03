@@ -1,9 +1,9 @@
 # NAME: AI-Other — 其他 AI（Perplexity/Copilot/HuggingFace/Mistral/OpenRouter/Windsurf/Poe/Groq/…）
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-01
+# BUILT: 2026-12-03
 # SUGGESTED POLICY: 美国家宽
 # SOURCES: vpsd:perplexity | vpsd:copilot | vpsd:huggingface | vpsd:mistral-ai | vpsd:openrouter | vpsd:windsurf | vpsd:poe | vpsd:groq | vpsd:cohere | vpsd:midjourney | vpsd:replit | vpsd:sourcegraph | vpsd:zed | vpsd:augment-code | vpsd:meta-ai | v2:perplexity | v2:github-copilot | v2:huggingface | v2:poe | v2:windsurf | v2:groq | sukka-ai:Perplexity | sukka-ai:POE | sukka-ai:GitHub Copilot | sukka-ai:groq | sukka-ai:OpenRouter AI - Unified Relay | sukka-ai:Windsurf (formerly Codeium) | sukka-ai:Meta AI | bm:Copilot | sukka-ai:Cloudflare AI Gateway | sukka-ai:Dify.AI | sukka-ai:Jasper | sukka-ai:OpenArt | sukka-ai:JetBrains AI | custom
-# COUNT: DOMAIN=22 DOMAIN-SUFFIX=54 DOMAIN-KEYWORD=1 TOTAL=77
+# COUNT: DOMAIN=20 DOMAIN-SUFFIX=57 DOMAIN-KEYWORD=1 TOTAL=78
 DOMAIN,api.jetbrains.ai
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,r.bing.com
@@ -18,8 +18,6 @@ DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
-DOMAIN,ai.meta.com
-DOMAIN,aidemos.meta.com
 DOMAIN,developer.meta.com
 DOMAIN,ai.developer.meta.com
 DOMAIN,llama.developer.meta.com
@@ -37,6 +35,7 @@ DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,replit.app
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,windsurf.build
@@ -58,6 +57,8 @@ DOMAIN-SUFFIX,hark.com
 DOMAIN-SUFFIX,identrust.com
 DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,copilot.microsoft.com

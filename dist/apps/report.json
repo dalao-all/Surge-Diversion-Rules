@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01",
+ "built": "2026-12-03",
  "order": [
   "OKX",
   "Binance",
@@ -477,7 +477,7 @@
   },
   "AI-Other": {
    "name": "其他 AI（Perplexity/Copilot/HuggingFace/Mistral/OpenRouter/Windsurf/Poe/Groq/…）",
-   "total": 77,
+   "total": 78,
    "per_source_raw": {
     "vpsd:perplexity": 4,
     "vpsd:copilot": 28,
@@ -493,7 +493,7 @@
     "vpsd:sourcegraph": 4,
     "vpsd:zed": 1,
     "vpsd:augment-code": 1,
-    "vpsd:meta-ai": 12,
+    "vpsd:meta-ai": 13,
     "v2:perplexity": 4,
     "v2:github-copilot": 7,
     "v2:huggingface": 3,
@@ -524,8 +524,8 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 22,
-    "DOMAIN-SUFFIX": 54,
+    "DOMAIN": 20,
+    "DOMAIN-SUFFIX": 57,
     "DOMAIN-KEYWORD": 1
    }
   },
@@ -2247,7 +2247,7 @@
    "total": 54,
    "per_source_raw": {
     "bm:ChinaMobile": 38,
-    "v2:chinamobile": 37,
+    "v2:chinamobile": 39,
     "v4own": 38,
     "custom": 0
    },
@@ -2723,9 +2723,9 @@
   },
   "CN-Common": {
    "name": "国内通用基础设施（无法归属单一 App：Sukka domestic/direct、企业内网等）",
-   "total": 677,
+   "total": 680,
    "per_source_raw": {
-    "v4common": 806,
+    "v4common": 809,
     "custom": 0
    },
    "dropped": {},
@@ -2733,8 +2733,8 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 39,
-    "DOMAIN-SUFFIX": 628,
+    "DOMAIN": 40,
+    "DOMAIN-SUFFIX": 630,
     "DOMAIN-KEYWORD": 9,
     "DOMAIN-WILDCARD": 1
    }
