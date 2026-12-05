@@ -1,9 +1,9 @@
 # NAME: ChatGPT — ChatGPT / OpenAI
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-04
+# BUILT: 2026-12-05
 # SUGGESTED POLICY: 美国家宽
 # SOURCES: v2:openai | bm:OpenAI | acl:OpenAi.list | vpsd:openai | sukka-ai:OpenAI / ChatGPT | custom
-# COUNT: DOMAIN=4 DOMAIN-SUFFIX=20 DOMAIN-KEYWORD=3 IP-CIDR=2 IP-ASN=1 TOTAL=30
+# COUNT: DOMAIN=4 DOMAIN-SUFFIX=22 DOMAIN-KEYWORD=3 IP-CIDR=2 IP-ASN=1 TOTAL=32
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaiassets.blob.core.windows.net
@@ -18,6 +18,8 @@ DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,openaimerge.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,openai.fm
 DOMAIN-SUFFIX,intercom.io
