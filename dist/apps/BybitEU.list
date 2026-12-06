@@ -1,11 +1,10 @@
 # NAME: BybitEU — Bybit EU
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-05
+# BUILT: 2026-12-06
 # SUGGESTED POLICY: 德国
 # SOURCES: repo-patch:finance-bybit-eu | custom
-# COUNT: DOMAIN-SUFFIX=6 DOMAIN-WILDCARD=1 TOTAL=7
+# COUNT: DOMAIN-SUFFIX=5 DOMAIN-WILDCARD=1 TOTAL=6
 DOMAIN-SUFFIX,bybit-tr.com
-DOMAIN-SUFFIX,bybit.eu
 DOMAIN-SUFFIX,bybitgeorgia.ge
 DOMAIN-SUFFIX,bybit.nl
 DOMAIN-SUFFIX,bytick.nl

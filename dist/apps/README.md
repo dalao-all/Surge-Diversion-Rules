@@ -1,6 +1,6 @@
 # 按 App 规则集（dist/apps）
 
-构建日期：2026-12-05。每个 App 一个文件，内容为多个上游同名规则的并集（去重、剔除国内共用域名、跨 App 冲突按优先级归属）。
+构建日期：2026-12-06。每个 App 一个文件，内容为多个上游同名规则的并集（去重、剔除国内共用域名、跨 App 冲突按优先级归属）。
 
 引用格式：`RULE-SET,https://raw.githubusercontent.com/dalao-all/Surge-Diversion-Rules/main/dist/apps/<App>.list,<策略>`
 
@@ -12,8 +12,8 @@
 |---|---|---|---|---|---|---|---|
 | 1 | OKX | [OKX.list](OKX.list) | 21 | 9 | 🪙 OKX 台湾 |  | v2:okx, bm:OKX, custom |
 | 2 | Binance | [Binance.list](Binance.list) | 48 | 45 | 🪙 Binance 台湾 |  | v2:binance, bm:Binance, acl:Binance.list, custom |
-| 3 | Bybit | [Bybit.list](Bybit.list) | 35 | 16 | 💳 Bybit 全球 |  | v2:bybit, repo-patch:finance-bybit-global, custom |
-| 4 | Bybit EU | [BybitEU.list](BybitEU.list) | 7 | 1 | 🇩🇪 Bybit 欧洲 |  | repo-patch:finance-bybit-eu, custom |
+| 3 | Bybit | [Bybit.list](Bybit.list) | 37 | 22 | 💳 Bybit 全球 |  | v2:bybit, repo-patch:finance-bybit-global, custom |
+| 4 | Bybit EU | [BybitEU.list](BybitEU.list) | 6 | 1 | 🇩🇪 Bybit 欧洲 |  | repo-patch:finance-bybit-eu, custom |
 | 5 | Bitget Wallet | [BitgetWallet.list](BitgetWallet.list) | 8 | 0 | 🪙 数字资产 |  | custom |
 | 6 | UU Wallet | [UUWallet.list](UUWallet.list) | 1 | 0 | 🪙 数字资产 |  | custom |
 | 7 | Plasma One | [PlasmaOne.list](PlasmaOne.list) | 3 | 0 | 🪙 数字资产 |  | custom |
@@ -22,7 +22,7 @@
 | 10 | Wise | [Wise.list](Wise.list) | 2 | 2 | 💸 Wise 台湾 |  | v2:wise, custom |
 | 11 | AI 通用依赖（验证码/风控/特性开关/登录） | [AI-Common.list](AI-Common.list) | 30 | 7 | 🤖 AI住宅 |  | repo-custom:reviewed-ai-auth, repo-custom:ai-login-endpoints, repo-custom:ai-challenge, repo-custom:ai-featureflags, custom |
 | 12 | Claude | [Claude.list](Claude.list) | 44 | 36 | 🤖 AI住宅 |  | v2:anthropic, bm:Claude, acl:Claude.list, acl:ClaudeAI.list, vpsd:anthropic, xiaolai:anthropic, sukka-ai:Anthropic / Claude, bm:Anthropic, custom |
-| 13 | ChatGPT / OpenAI | [ChatGPT.list](ChatGPT.list) | 32 | 31 | 🤖 AI住宅 |  | v2:openai, bm:OpenAI, acl:OpenAi.list, vpsd:openai, sukka-ai:OpenAI / ChatGPT, custom |
+| 13 | ChatGPT / OpenAI | [ChatGPT.list](ChatGPT.list) | 32 | 33 | 🤖 AI住宅 |  | v2:openai, bm:OpenAI, acl:OpenAi.list, vpsd:openai, sukka-ai:OpenAI / ChatGPT, custom |
 | 14 | Gemini / Google AI | [Gemini.list](Gemini.list) | 55 | 51 | 🤖 AI住宅 |  | v2:google-gemini, v2:google-deepmind, bm:Gemini, acl:Gemini.list, vpsd:google-ai, sukka-ai:Google, bm:BardAI, custom |
 | 15 | Grok / xAI | [Grok.list](Grok.list) | 9 | 7 | 🤖 AI住宅 |  | v2:xai, vpsd:x-ai, sukka-ai:Grok, custom |
 | 16 | Cursor | [Cursor.list](Cursor.list) | 8 | 5 | 🤖 AI住宅 |  | v2:cursor, vpsd:cursor, sukka-ai:Cursor, custom |

@@ -1,11 +1,10 @@
 # NAME: Bybit — Bybit
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-05
+# BUILT: 2026-12-06
 # SUGGESTED POLICY: 台湾
 # SOURCES: v2:bybit | repo-patch:finance-bybit-global | custom
-# COUNT: DOMAIN=4 DOMAIN-SUFFIX=29 DOMAIN-KEYWORD=2 TOTAL=35
+# COUNT: DOMAIN=3 DOMAIN-SUFFIX=32 DOMAIN-KEYWORD=2 TOTAL=37
 DOMAIN,20007249l4s.my-imcloud.com
-DOMAIN,api.wsot2022.com
 DOMAIN,bybit-exchange.github.io
 DOMAIN,bybit.ada.support
 DOMAIN-SUFFIX,bybit.ae
@@ -29,6 +28,9 @@ DOMAIN-SUFFIX,byhkbit.com
 DOMAIN-SUFFIX,bynbc.com
 DOMAIN-SUFFIX,bytick.com
 DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,wsot2022.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
+DOMAIN-SUFFIX,bybit.eu
 DOMAIN-SUFFIX,bybit.com.hk
 DOMAIN-SUFFIX,bybit.id
 DOMAIN-SUFFIX,bymj.io

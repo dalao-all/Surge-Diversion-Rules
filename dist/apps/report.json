@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05",
+ "built": "2026-12-06",
  "order": [
   "OKX",
   "Binance",
@@ -192,9 +192,9 @@
   },
   "Bybit": {
    "name": "Bybit",
-   "total": 35,
+   "total": 37,
    "per_source_raw": {
-    "v2:bybit": 16,
+    "v2:bybit": 22,
     "repo-patch:finance-bybit-global": 1,
     "custom": 19
    },
@@ -205,14 +205,14 @@
     "DOMAIN,20007249l4s.my-imcloud.com"
    ],
    "count": {
-    "DOMAIN": 4,
-    "DOMAIN-SUFFIX": 29,
+    "DOMAIN": 3,
+    "DOMAIN-SUFFIX": 32,
     "DOMAIN-KEYWORD": 2
    }
   },
   "BybitEU": {
    "name": "Bybit EU",
-   "total": 7,
+   "total": 6,
    "per_source_raw": {
     "repo-patch:finance-bybit-eu": 1,
     "custom": 6
@@ -222,7 +222,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN-SUFFIX": 6,
+    "DOMAIN-SUFFIX": 5,
     "DOMAIN-WILDCARD": 1
    }
   },
@@ -390,7 +390,7 @@
     "v2:openai": 22,
     "bm:OpenAI": 25,
     "acl:OpenAi.list": 13,
-    "vpsd:openai": 31,
+    "vpsd:openai": 33,
     "sukka-ai:OpenAI / ChatGPT": 8,
     "custom": 3
    },
@@ -2741,6 +2741,12 @@
   }
  },
  "conflicts": [
+  {
+   "rule": "DOMAIN-SUFFIX,bybit.eu",
+   "kept_in": "Bybit",
+   "removed_from": "BybitEU",
+   "reason": "完全重复，归优先级更高的 App"
+  },
   {
    "rule": "DOMAIN-SUFFIX,bnappzh.co",
    "kept_in": "Binance",
