@@ -1,8 +1,8 @@
 {
  "v2fly": {
   "url": "https://github.com/v2fly/domain-list-community.git",
-  "commit": "3b638b55da25c985a89e9e00fe124030dea87eab",
-  "date": "2026-12-05"
+  "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+  "date": "2026-12-08"
  },
  "bm": {
   "url": "https://github.com/blackmatrix7/ios_rule_script.git",
