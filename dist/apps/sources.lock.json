@@ -16,8 +16,8 @@
  },
  "vpsd": {
   "url": "https://github.com/VPSDance/ai-proxy-rules.git",
-  "commit": "5f5e86feaff969229b5f3ad7b08a425fe366460a",
-  "date": "2026-12-06"
+  "commit": "0c182783d54b6150037cdeffddc1d38ce0de0ce1",
+  "date": "2026-12-07"
  },
  "xiaolai": {
   "url": "https://github.com/xiaolai/anthropic-claude-surge-rules-set.git",
@@ -31,6 +31,6 @@
  },
  "official:telegram": {
   "url": "https://core.telegram.org/resources/cidr.txt",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-08"
  }
 }
