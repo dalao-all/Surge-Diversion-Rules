@@ -16,8 +16,8 @@
  },
  "vpsd": {
   "url": "https://github.com/VPSDance/ai-proxy-rules.git",
-  "commit": "0c182783d54b6150037cdeffddc1d38ce0de0ce1",
-  "date": "2026-12-07"
+  "commit": "82d69c9a7f97035ee16eaeb2ceaee11aaf9a0df2",
+  "date": "2026-12-08"
  },
  "xiaolai": {
   "url": "https://github.com/xiaolai/anthropic-claude-surge-rules-set.git",
@@ -26,11 +26,11 @@
  },
  "sukka": {
   "url": "https://github.com/SukkaW/Surge.git",
-  "commit": "113b673c49d9cbca97e4d1bcda02b106cc56ca02",
-  "date": "2026-12-06"
+  "commit": "29005b65d6727d17c4fc30672389fcecaace9e75",
+  "date": "2026-12-08"
  },
  "official:telegram": {
   "url": "https://core.telegram.org/resources/cidr.txt",
-  "fetched": "2026-12-08"
+  "fetched": "2026-12-09"
  }
 }
