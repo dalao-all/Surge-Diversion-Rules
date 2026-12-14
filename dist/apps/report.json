@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13",
+ "built": "2026-12-14",
  "order": [
   "OKX",
   "Binance",
@@ -418,7 +418,7 @@
     "v2:google-deepmind": 57,
     "bm:Gemini": 10,
     "acl:Gemini.list": 10,
-    "vpsd:google-ai": 51,
+    "vpsd:google-ai": 57,
     "sukka-ai:Google": 27,
     "bm:BardAI": 10,
     "custom": 0
