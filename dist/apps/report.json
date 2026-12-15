@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14",
+ "built": "2026-12-15",
  "order": [
   "OKX",
   "Binance",
@@ -414,8 +414,8 @@
    "name": "Gemini / Google AI",
    "total": 61,
    "per_source_raw": {
-    "v2:google-gemini": 57,
-    "v2:google-deepmind": 57,
+    "v2:google-gemini": 58,
+    "v2:google-deepmind": 58,
     "bm:Gemini": 10,
     "acl:Gemini.list": 10,
     "vpsd:google-ai": 57,
@@ -562,9 +562,9 @@
   },
   "YouTube": {
    "name": "YouTube",
-   "total": 179,
+   "total": 180,
    "per_source_raw": {
-    "v2:youtube": 176,
+    "v2:youtube": 177,
     "bm:YouTube": 178,
     "bm:YouTubeMusic": 1,
     "acl:YouTube.list": 13,
@@ -583,7 +583,7 @@
    "kept_overlap_cn_custom": [],
    "count": {
     "DOMAIN": 1,
-    "DOMAIN-SUFFIX": 177,
+    "DOMAIN-SUFFIX": 178,
     "DOMAIN-KEYWORD": 1
    }
   },
@@ -591,7 +591,7 @@
    "name": "Google（搜索/Chrome/Gmail/地图/云端硬盘/Play/FCM/Authenticator）",
    "total": 735,
    "per_source_raw": {
-    "v2:google": 953,
+    "v2:google": 955,
     "bm:Google": 695,
     "bm:GoogleDrive": 5,
     "bm:GoogleEarth": 16,
@@ -2994,6 +2994,12 @@
    "reason": "完全重复，归优先级更高的 App"
   },
   {
+   "rule": "DOMAIN-SUFFIX,g.ai",
+   "kept_in": "Gemini",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
    "rule": "DOMAIN-SUFFIX,youtube",
    "kept_in": "YouTube",
    "removed_from": "Google",
@@ -3019,6 +3025,12 @@
   },
   {
    "rule": "DOMAIN-SUFFIX,youtu.be",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,youtube-3rd-party.com",
    "kept_in": "YouTube",
    "removed_from": "Google",
    "reason": "完全重复，归优先级更高的 App"
