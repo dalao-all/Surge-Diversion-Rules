@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "order": [
   "OKX",
   "Binance",
@@ -385,9 +385,9 @@
   },
   "ChatGPT": {
    "name": "ChatGPT / OpenAI",
-   "total": 32,
+   "total": 33,
    "per_source_raw": {
-    "v2:openai": 22,
+    "v2:openai": 23,
     "bm:OpenAI": 25,
     "acl:OpenAi.list": 13,
     "vpsd:openai": 33,
@@ -404,7 +404,7 @@
    "kept_overlap_cn_custom": [],
    "count": {
     "DOMAIN": 4,
-    "DOMAIN-SUFFIX": 22,
+    "DOMAIN-SUFFIX": 23,
     "DOMAIN-KEYWORD": 3,
     "IP-CIDR": 2,
     "IP-ASN": 1
