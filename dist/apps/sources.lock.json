@@ -1,8 +1,8 @@
 {
  "v2fly": {
   "url": "https://github.com/v2fly/domain-list-community.git",
-  "commit": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
-  "date": "2026-12-18"
+  "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "date": "2026-12-19"
  },
  "bm": {
   "url": "https://github.com/blackmatrix7/ios_rule_script.git",
@@ -11,13 +11,13 @@
  },
  "acl": {
   "url": "https://github.com/ACL4SSR/ACL4SSR.git",
-  "commit": "01a41f92463f6386676138b85c161e7998c0c495",
-  "date": "2026-12-18"
+  "commit": "5ff7653a9d5e55a5fce775387d4b647812b69e2d",
+  "date": "2026-12-19"
  },
  "vpsd": {
   "url": "https://github.com/VPSDance/ai-proxy-rules.git",
-  "commit": "5669c7d9df427fd4a428573cbe3c32638d57daf3",
-  "date": "2026-12-18"
+  "commit": "e8d0553f7673713da31dd94e4239553c1cf4dbb7",
+  "date": "2026-12-19"
  },
  "xiaolai": {
   "url": "https://github.com/xiaolai/anthropic-claude-surge-rules-set.git",
