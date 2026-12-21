@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19",
+ "built": "2026-12-21",
  "order": [
   "OKX",
   "Binance",
@@ -2676,7 +2676,7 @@
    "total": 150,
    "per_source_raw": {
     "bm:XiaoMi": 157,
-    "v2:xiaomi": 52,
+    "v2:xiaomi": 54,
     "v4dep:xiaomi-iot-shared": 4,
     "custom": 0
    },
