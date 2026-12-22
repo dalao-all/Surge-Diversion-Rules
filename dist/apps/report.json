@@ -412,13 +412,13 @@
   },
   "Gemini": {
    "name": "Gemini / Google AI",
-   "total": 61,
+   "total": 62,
    "per_source_raw": {
     "v2:google-gemini": 58,
     "v2:google-deepmind": 58,
     "bm:Gemini": 10,
     "acl:Gemini.list": 10,
-    "vpsd:google-ai": 58,
+    "vpsd:google-ai": 59,
     "sukka-ai:Google": 27,
     "bm:BardAI": 10,
     "custom": 0
@@ -432,7 +432,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 21,
+    "DOMAIN": 22,
     "DOMAIN-SUFFIX": 38,
     "DOMAIN-KEYWORD": 2
    }
