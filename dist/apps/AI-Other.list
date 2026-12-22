@@ -1,11 +1,17 @@
 # NAME: AI-Other — 其他 AI（Perplexity/Copilot/HuggingFace/Mistral/OpenRouter/Windsurf/Poe/Groq/…）
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-21
+# BUILT: 2026-12-22
 # SUGGESTED POLICY: 美国家宽
 # SOURCES: vpsd:perplexity | vpsd:copilot | vpsd:huggingface | vpsd:mistral-ai | vpsd:openrouter | vpsd:windsurf | vpsd:poe | vpsd:groq | vpsd:cohere | vpsd:midjourney | vpsd:replit | vpsd:sourcegraph | vpsd:zed | vpsd:augment-code | vpsd:meta-ai | v2:perplexity | v2:github-copilot | v2:huggingface | v2:poe | v2:windsurf | v2:groq | sukka-ai:Perplexity | sukka-ai:POE | sukka-ai:GitHub Copilot | sukka-ai:groq | sukka-ai:OpenRouter AI - Unified Relay | sukka-ai:Windsurf (formerly Codeium) | sukka-ai:Meta AI | bm:Copilot | sukka-ai:Cloudflare AI Gateway | sukka-ai:Dify.AI | sukka-ai:Jasper | sukka-ai:OpenArt | sukka-ai:JetBrains AI | custom
-# COUNT: DOMAIN=20 DOMAIN-SUFFIX=57 DOMAIN-KEYWORD=1 TOTAL=78
+# COUNT: DOMAIN=29 DOMAIN-SUFFIX=60 DOMAIN-KEYWORD=1 TOTAL=90
 DOMAIN,api.jetbrains.ai
+DOMAIN,production-copilot-host.webpubsub.azure.com
+DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
+DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
+DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
+DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
 DOMAIN,r.bing.com
 DOMAIN,sydney.bing.com
 DOMAIN,www.bing.com
@@ -14,10 +20,13 @@ DOMAIN,browser-intake-datadoghq.com
 DOMAIN,gateway.ai.cloudflare.com
 DOMAIN,static.cloudflareinsights.com
 DOMAIN,pplx-res.cloudinary.com
+DOMAIN,default.exp-tas.com
+DOMAIN,copilot-reports.github.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
+DOMAIN,origin-tracker.githubusercontent.com
 DOMAIN,developer.meta.com
 DOMAIN,ai.developer.meta.com
 DOMAIN,llama.developer.meta.com
@@ -51,6 +60,8 @@ DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,codeium.com
 DOMAIN-SUFFIX,codeiumdata.com
 DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,copilot.com
+DOMAIN-SUFFIX,copilot-stg.com
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,hark.com
@@ -75,6 +86,7 @@ DOMAIN-SUFFIX,zed.dev
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
 DOMAIN-SUFFIX,repl.it
+DOMAIN-SUFFIX,copilot.cloud.microsoft
 DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,llamameta.net
 DOMAIN-SUFFIX,api.microsoftapp.net

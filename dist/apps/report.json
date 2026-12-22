@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "order": [
   "OKX",
   "Binance",
@@ -367,7 +367,7 @@
    "dropped": {
     "不支持的类型/非法": 5,
     "IP(来源未列入 ip_sources)": 6,
-    "exclude": 6,
+    "exclude": 4,
     "泛关键词(keyword_denylist)": 4
    },
    "dead_by_protect_cn": [],
@@ -385,17 +385,17 @@
   },
   "ChatGPT": {
    "name": "ChatGPT / OpenAI",
-   "total": 33,
+   "total": 34,
    "per_source_raw": {
     "v2:openai": 23,
     "bm:OpenAI": 25,
     "acl:OpenAi.list": 13,
-    "vpsd:openai": 34,
+    "vpsd:openai": 44,
     "sukka-ai:OpenAI / ChatGPT": 8,
     "custom": 3
    },
    "dropped": {
-    "exclude": 24,
+    "exclude": 16,
     "不支持的类型/非法": 6,
     "IP(来源未列入 ip_sources)": 5
    },
@@ -403,7 +403,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 4,
+    "DOMAIN": 5,
     "DOMAIN-SUFFIX": 23,
     "DOMAIN-KEYWORD": 3,
     "IP-CIDR": 2,
@@ -477,10 +477,10 @@
   },
   "AI-Other": {
    "name": "其他 AI（Perplexity/Copilot/HuggingFace/Mistral/OpenRouter/Windsurf/Poe/Groq/…）",
-   "total": 78,
+   "total": 90,
    "per_source_raw": {
     "vpsd:perplexity": 4,
-    "vpsd:copilot": 28,
+    "vpsd:copilot": 25,
     "vpsd:huggingface": 3,
     "vpsd:mistral-ai": 1,
     "vpsd:openrouter": 1,
@@ -516,16 +516,16 @@
     "custom": 10
    },
    "dropped": {
-    "exclude": 17,
-    "IP(来源未列入 ip_sources)": 5,
-    "不支持的类型/非法": 6
+    "exclude": 15,
+    "不支持的类型/非法": 6,
+    "IP(来源未列入 ip_sources)": 4
    },
    "dead_by_protect_cn": [],
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 20,
-    "DOMAIN-SUFFIX": 57,
+    "DOMAIN": 29,
+    "DOMAIN-SUFFIX": 60,
     "DOMAIN-KEYWORD": 1
    }
   },
@@ -2874,51 +2874,15 @@
    "reason": "完全重复，归优先级更高的 App"
   },
   {
-   "rule": "DOMAIN-SUFFIX,statsigapi.net",
+   "rule": "DOMAIN,workos.imgix.net",
    "kept_in": "AI-Common",
    "removed_from": "ChatGPT",
    "reason": "完全重复，归优先级更高的 App"
   },
   {
-   "rule": "DOMAIN-SUFFIX,challenges.cloudflare.com",
-   "kept_in": "Claude",
-   "removed_from": "AI-Other",
-   "reason": "完全重复，归优先级更高的 App"
-  },
-  {
-   "rule": "DOMAIN-SUFFIX,featuregates.org",
-   "kept_in": "ChatGPT",
-   "removed_from": "AI-Other",
-   "reason": "完全重复，归优先级更高的 App"
-  },
-  {
-   "rule": "DOMAIN-SUFFIX,intercom.io",
-   "kept_in": "ChatGPT",
-   "removed_from": "AI-Other",
-   "reason": "完全重复，归优先级更高的 App"
-  },
-  {
-   "rule": "DOMAIN-SUFFIX,intercomcdn.com",
-   "kept_in": "ChatGPT",
-   "removed_from": "AI-Other",
-   "reason": "完全重复，归优先级更高的 App"
-  },
-  {
-   "rule": "DOMAIN-SUFFIX,segment.io",
-   "kept_in": "Claude",
-   "removed_from": "AI-Other",
-   "reason": "完全重复，归优先级更高的 App"
-  },
-  {
-   "rule": "DOMAIN-SUFFIX,sentry.io",
-   "kept_in": "ChatGPT",
-   "removed_from": "AI-Other",
-   "reason": "完全重复，归优先级更高的 App"
-  },
-  {
-   "rule": "DOMAIN-SUFFIX,stripe.com",
+   "rule": "DOMAIN-SUFFIX,statsigapi.net",
    "kept_in": "AI-Common",
-   "removed_from": "AI-Other",
+   "removed_from": "ChatGPT",
    "reason": "完全重复，归优先级更高的 App"
   },
   {
@@ -2940,7 +2904,31 @@
    "reason": "完全重复，归优先级更高的 App"
   },
   {
+   "rule": "DOMAIN-SUFFIX,challenges.cloudflare.com",
+   "kept_in": "Claude",
+   "removed_from": "AI-Other",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
    "rule": "DOMAIN-SUFFIX,chatgpt.com",
+   "kept_in": "ChatGPT",
+   "removed_from": "AI-Other",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,featuregates.org",
+   "kept_in": "ChatGPT",
+   "removed_from": "AI-Other",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,intercom.io",
+   "kept_in": "ChatGPT",
+   "removed_from": "AI-Other",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,intercomcdn.com",
    "kept_in": "ChatGPT",
    "removed_from": "AI-Other",
    "reason": "完全重复，归优先级更高的 App"
@@ -2972,6 +2960,24 @@
   {
    "rule": "DOMAIN-SUFFIX,openaicom.imgix.net",
    "kept_in": "ChatGPT",
+   "removed_from": "AI-Other",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,segment.io",
+   "kept_in": "Claude",
+   "removed_from": "AI-Other",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,sentry.io",
+   "kept_in": "ChatGPT",
+   "removed_from": "AI-Other",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,stripe.com",
+   "kept_in": "AI-Common",
    "removed_from": "AI-Other",
    "reason": "完全重复，归优先级更高的 App"
   },
@@ -6702,22 +6708,46 @@
    "reason": "被前序 statsig.com 后缀覆盖（死规则）"
   },
   {
+   "rule": "DOMAIN,cdn.workos.com",
+   "kept_in": "AI-Common",
+   "removed_from": "ChatGPT",
+   "reason": "被前序 workos.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN,forwarder.workos.com",
+   "kept_in": "AI-Common",
+   "removed_from": "ChatGPT",
+   "reason": "被前序 workos.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN,frontend-apps-multi-region.workos.com",
+   "kept_in": "AI-Common",
+   "removed_from": "ChatGPT",
+   "reason": "被前序 workos.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN,images.workoscdn.com",
+   "kept_in": "AI-Common",
+   "removed_from": "ChatGPT",
+   "reason": "被前序 workoscdn.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN,setup.workos.com",
+   "kept_in": "AI-Common",
+   "removed_from": "ChatGPT",
+   "reason": "被前序 workos.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN,js.stripe.com",
+   "kept_in": "AI-Common",
+   "removed_from": "ChatGPT",
+   "reason": "被前序 stripe.com 后缀覆盖（死规则）"
+  },
+  {
    "rule": "DOMAIN,api.statsig.com",
    "kept_in": "AI-Common",
    "removed_from": "AI-Other",
    "reason": "被前序 statsig.com 后缀覆盖（死规则）"
-  },
-  {
-   "rule": "DOMAIN-SUFFIX,client-api.arkoselabs.com",
-   "kept_in": "AI-Common",
-   "removed_from": "AI-Other",
-   "reason": "被前序 arkoselabs.com 后缀覆盖（死规则）"
-  },
-  {
-   "rule": "DOMAIN-SUFFIX,events.statsigapi.net",
-   "kept_in": "AI-Common",
-   "removed_from": "AI-Other",
-   "reason": "被前序 statsigapi.net 后缀覆盖（死规则）"
   },
   {
    "rule": "DOMAIN,chat.openai.com.cdn.cloudflare.net",
@@ -6730,6 +6760,18 @@
    "kept_in": "ChatGPT",
    "removed_from": "AI-Other",
    "reason": "被前序 livekit.cloud 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,client-api.arkoselabs.com",
+   "kept_in": "AI-Common",
+   "removed_from": "AI-Other",
+   "reason": "被前序 arkoselabs.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,events.statsigapi.net",
+   "kept_in": "AI-Common",
+   "removed_from": "AI-Other",
+   "reason": "被前序 statsigapi.net 后缀覆盖（死规则）"
   },
   {
    "rule": "DOMAIN-SUFFIX,host.livekit.cloud",

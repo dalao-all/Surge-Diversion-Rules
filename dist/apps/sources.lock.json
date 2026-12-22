@@ -1,8 +1,8 @@
 {
  "v2fly": {
   "url": "https://github.com/v2fly/domain-list-community.git",
-  "commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
-  "date": "2026-12-20"
+  "commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
+  "date": "2026-12-21"
  },
  "bm": {
   "url": "https://github.com/blackmatrix7/ios_rule_script.git",
@@ -16,8 +16,8 @@
  },
  "vpsd": {
   "url": "https://github.com/VPSDance/ai-proxy-rules.git",
-  "commit": "96ece5f8601b7ea9ea56cd9935b73757025c4f33",
-  "date": "2026-12-20"
+  "commit": "0a354b47ef08450f78c4f76e52f1b809802ed413",
+  "date": "2026-12-22"
  },
  "xiaolai": {
   "url": "https://github.com/xiaolai/anthropic-claude-surge-rules-set.git",
@@ -31,6 +31,6 @@
  },
  "official:telegram": {
   "url": "https://core.telegram.org/resources/cidr.txt",
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-22"
  }
 }
