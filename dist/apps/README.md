@@ -1,6 +1,6 @@
 # 按 App 规则集（dist/apps）
 
-构建日期：2026-12-24。每个 App 一个文件，内容为多个上游同名规则的并集（去重、剔除国内共用域名、跨 App 冲突按优先级归属）。
+构建日期：2026-12-25。每个 App 一个文件，内容为多个上游同名规则的并集（去重、剔除国内共用域名、跨 App 冲突按优先级归属）。
 
 引用格式：`RULE-SET,https://raw.githubusercontent.com/dalao-all/Surge-Diversion-Rules/main/dist/apps/<App>.list,<策略>`
 
@@ -11,7 +11,7 @@
 | # | App | 文件 | 条目 | 最大单一上游 | 建议策略 | 覆盖的 v4 App | 上游 |
 |---|---|---|---|---|---|---|---|
 | 1 | OKX | [OKX.list](OKX.list) | 21 | 9 | 🪙 OKX 台湾 |  | v2:okx, bm:OKX, custom |
-| 2 | Binance | [Binance.list](Binance.list) | 48 | 45 | 🪙 Binance 台湾 |  | v2:binance, bm:Binance, acl:Binance.list, custom |
+| 2 | Binance | [Binance.list](Binance.list) | 48 | 46 | 🪙 Binance 台湾 |  | v2:binance, bm:Binance, acl:Binance.list, custom |
 | 3 | Bybit | [Bybit.list](Bybit.list) | 37 | 22 | 💳 Bybit 全球 |  | v2:bybit, repo-patch:finance-bybit-global, custom |
 | 4 | Bybit EU | [BybitEU.list](BybitEU.list) | 6 | 1 | 🇩🇪 Bybit 欧洲 |  | repo-patch:finance-bybit-eu, custom |
 | 5 | Bitget Wallet | [BitgetWallet.list](BitgetWallet.list) | 8 | 0 | 🪙 数字资产 |  | custom |
@@ -23,20 +23,20 @@
 | 11 | AI 通用依赖（验证码/风控/特性开关/登录） | [AI-Common.list](AI-Common.list) | 30 | 7 | 🤖 AI住宅 |  | repo-custom:reviewed-ai-auth, repo-custom:ai-login-endpoints, repo-custom:ai-challenge, repo-custom:ai-featureflags, custom |
 | 12 | Claude | [Claude.list](Claude.list) | 44 | 36 | 🤖 AI住宅 |  | v2:anthropic, bm:Claude, acl:Claude.list, acl:ClaudeAI.list, vpsd:anthropic, xiaolai:anthropic, sukka-ai:Anthropic / Claude, bm:Anthropic, custom |
 | 13 | ChatGPT / OpenAI | [ChatGPT.list](ChatGPT.list) | 34 | 44 | 🤖 AI住宅 |  | v2:openai, bm:OpenAI, acl:OpenAi.list, vpsd:openai, sukka-ai:OpenAI / ChatGPT, custom |
-| 14 | Gemini / Google AI | [Gemini.list](Gemini.list) | 62 | 59 | 🤖 AI住宅 |  | v2:google-gemini, v2:google-deepmind, bm:Gemini, acl:Gemini.list, vpsd:google-ai, sukka-ai:Google, bm:BardAI, custom |
+| 14 | Gemini / Google AI | [Gemini.list](Gemini.list) | 65 | 61 | 🤖 AI住宅 |  | v2:google-gemini, v2:google-deepmind, bm:Gemini, acl:Gemini.list, vpsd:google-ai, sukka-ai:Google, bm:BardAI, custom |
 | 15 | Grok / xAI | [Grok.list](Grok.list) | 9 | 7 | 🤖 AI住宅 |  | v2:xai, vpsd:x-ai, sukka-ai:Grok, custom |
 | 16 | Cursor | [Cursor.list](Cursor.list) | 8 | 5 | 🤖 AI住宅 |  | v2:cursor, vpsd:cursor, sukka-ai:Cursor, custom |
 | 17 | 其他 AI（Perplexity/Copilot/HuggingFace/Mistral/OpenRouter/Windsurf/Poe/Groq/…） | [AI-Other.list](AI-Other.list) | 90 | 40 | 🤖 AI住宅 |  | vpsd:perplexity, vpsd:copilot, vpsd:huggingface, vpsd:mistral-ai, vpsd:openrouter, vpsd:windsurf, vpsd:poe, vpsd:groq, vpsd:cohere, vpsd:midjourney, vpsd:replit, vpsd:sourcegraph, vpsd:zed, vpsd:augment-code, vpsd:meta-ai, v2:perplexity, v2:github-copilot, v2:huggingface, v2:poe, v2:windsurf, v2:groq, sukka-ai:Perplexity, sukka-ai:POE, sukka-ai:GitHub Copilot, sukka-ai:groq, sukka-ai:OpenRouter AI - Unified Relay, sukka-ai:Windsurf (formerly Codeium), sukka-ai:Meta AI, bm:Copilot, sukka-ai:Cloudflare AI Gateway, sukka-ai:Dify.AI, sukka-ai:Jasper, sukka-ai:OpenArt, sukka-ai:JetBrains AI, custom |
 | 18 | Notion | [Notion.list](Notion.list) | 9 | 7 | 🤖 AI住宅 |  | v2:notion, bm:Notion, custom |
 | 19 | IP 检测站点 | [IPCheck.list](IPCheck.list) | 9 | 0 | 🤖 AI住宅 |  | custom |
 | 20 | YouTube | [YouTube.list](YouTube.list) | 180 | 178 | 📺 YouTube |  | v2:youtube, bm:YouTube, bm:YouTubeMusic, acl:YouTube.list, acl:YouTubeMusic.list, sukka-stream:YouTube, sukka-stream:YouTube Music, custom |
-| 21 | Google（搜索/Chrome/Gmail/地图/云端硬盘/Play/FCM/Authenticator） | [Google.list](Google.list) | 735 | 955 | 🤖 AI住宅 |  | v2:google, bm:Google, bm:GoogleDrive, bm:GoogleEarth, bm:GoogleFCM, acl:Google.list, acl:GoogleFCM.list, acl:GoogleEarth.list, sukka-global:GOOGLE, sukka-gl:Google, bm:GoogleSearch, bm:GoogleVoice, custom |
+| 21 | Google（搜索/Chrome/Gmail/地图/云端硬盘/Play/FCM/Authenticator） | [Google.list](Google.list) | 735 | 958 | 🤖 AI住宅 |  | v2:google, bm:Google, bm:GoogleDrive, bm:GoogleEarth, bm:GoogleFCM, acl:Google.list, acl:GoogleFCM.list, acl:GoogleEarth.list, sukka-global:GOOGLE, sukka-gl:Google, bm:GoogleSearch, bm:GoogleVoice, custom |
 | 22 | TikTok（国际版） | [TikTok.list](TikTok.list) | 69 | 39 | 🎵 TikTok |  | v2:tiktok, bm:TikTok, acl:TikTok.list, sukka-stream:TikTok, custom |
 | 23 | WhatsApp | [WhatsApp.list](WhatsApp.list) | 13 | 11 | 💬 WhatsApp |  | v2:whatsapp, bm:Whatsapp, acl:Whatsapp.list, custom |
 | 24 | Instagram | [Instagram.list](Instagram.list) | 74 | 72 | 📘 Meta |  | v2:instagram, bm:Instagram, acl:Instagram.list, custom |
 | 25 | Threads | [Threads.list](Threads.list) | 2 | 2 | 📘 Meta |  | v2:threads, bm:Threads, custom |
 | 26 | Facebook / Messenger | [Facebook.list](Facebook.list) | 491 | 570 | 📘 Meta |  | v2:facebook, v2:messenger, v2:facebook-dev, bm:Facebook, acl:Facebook.list, sukka-gl:Facebook, custom |
-| 27 | Reddit | [Reddit.list](Reddit.list) | 13 | 12 | 👽 Reddit |  | v2:reddit, bm:Reddit, acl:Reddit.list, sukka-gl:Reddit, custom |
+| 27 | Reddit | [Reddit.list](Reddit.list) | 13 | 13 | 👽 Reddit |  | v2:reddit, bm:Reddit, acl:Reddit.list, sukka-gl:Reddit, custom |
 | 28 | Netflix | [Netflix.list](Netflix.list) | 1154 | 1156 | 🎬 Netflix |  | v2:netflix, bm:Netflix, acl:Netflix.list, acl:NetflixIP.list, sukka-stream:Netflix, custom |
 | 29 | Telegram | [Telegram.list](Telegram.list) | 47 | 40 | ✈️ Telegram |  | v2:telegram, bm:Telegram, acl:Telegram.list, bm:TelegramNL, bm:TelegramSG, bm:TelegramUS, custom |
 | 30 | X / Twitter | [X.list](X.list) | 39 | 33 | 🐦 X |  | v2:twitter, bm:Twitter, acl:Twitter.list, sukka-gl:Twitter, custom |

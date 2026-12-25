@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "order": [
   "OKX",
   "Binance",
@@ -174,7 +174,7 @@
    "name": "Binance",
    "total": 48,
    "per_source_raw": {
-    "v2:binance": 45,
+    "v2:binance": 46,
     "bm:Binance": 11,
     "acl:Binance.list": 8,
     "custom": 0
@@ -412,10 +412,10 @@
   },
   "Gemini": {
    "name": "Gemini / Google AI",
-   "total": 62,
+   "total": 65,
    "per_source_raw": {
-    "v2:google-gemini": 58,
-    "v2:google-deepmind": 58,
+    "v2:google-gemini": 61,
+    "v2:google-deepmind": 61,
     "bm:Gemini": 10,
     "acl:Gemini.list": 10,
     "vpsd:google-ai": 59,
@@ -432,8 +432,8 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 22,
-    "DOMAIN-SUFFIX": 38,
+    "DOMAIN": 24,
+    "DOMAIN-SUFFIX": 39,
     "DOMAIN-KEYWORD": 2
    }
   },
@@ -591,7 +591,7 @@
    "name": "Google（搜索/Chrome/Gmail/地图/云端硬盘/Play/FCM/Authenticator）",
    "total": 735,
    "per_source_raw": {
-    "v2:google": 955,
+    "v2:google": 958,
     "bm:Google": 695,
     "bm:GoogleDrive": 5,
     "bm:GoogleEarth": 16,
@@ -734,7 +734,7 @@
    "name": "Reddit",
    "total": 13,
    "per_source_raw": {
-    "v2:reddit": 12,
+    "v2:reddit": 13,
     "bm:Reddit": 6,
     "acl:Reddit.list": 4,
     "sukka-gl:Reddit": 6,
@@ -2988,13 +2988,19 @@
    "reason": "完全重复，归优先级更高的 App"
   },
   {
-   "rule": "DOMAIN-SUFFIX,ai.studio",
+   "rule": "DOMAIN-SUFFIX,gemma.ai",
    "kept_in": "Gemini",
    "removed_from": "Google",
    "reason": "完全重复，归优先级更高的 App"
   },
   {
-   "rule": "DOMAIN-SUFFIX,gemma.ai",
+   "rule": "DOMAIN-SUFFIX,ai.dev",
+   "kept_in": "Gemini",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,ai.studio",
    "kept_in": "Gemini",
    "removed_from": "Google",
    "reason": "完全重复，归优先级更高的 App"
