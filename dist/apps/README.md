@@ -1,6 +1,6 @@
 # 按 App 规则集（dist/apps）
 
-构建日期：2026-12-25。每个 App 一个文件，内容为多个上游同名规则的并集（去重、剔除国内共用域名、跨 App 冲突按优先级归属）。
+构建日期：2026-12-28。每个 App 一个文件，内容为多个上游同名规则的并集（去重、剔除国内共用域名、跨 App 冲突按优先级归属）。
 
 引用格式：`RULE-SET,https://raw.githubusercontent.com/dalao-all/Surge-Diversion-Rules/main/dist/apps/<App>.list,<策略>`
 
@@ -23,7 +23,7 @@
 | 11 | AI 通用依赖（验证码/风控/特性开关/登录） | [AI-Common.list](AI-Common.list) | 30 | 7 | 🤖 AI住宅 |  | repo-custom:reviewed-ai-auth, repo-custom:ai-login-endpoints, repo-custom:ai-challenge, repo-custom:ai-featureflags, custom |
 | 12 | Claude | [Claude.list](Claude.list) | 44 | 36 | 🤖 AI住宅 |  | v2:anthropic, bm:Claude, acl:Claude.list, acl:ClaudeAI.list, vpsd:anthropic, xiaolai:anthropic, sukka-ai:Anthropic / Claude, bm:Anthropic, custom |
 | 13 | ChatGPT / OpenAI | [ChatGPT.list](ChatGPT.list) | 34 | 44 | 🤖 AI住宅 |  | v2:openai, bm:OpenAI, acl:OpenAi.list, vpsd:openai, sukka-ai:OpenAI / ChatGPT, custom |
-| 14 | Gemini / Google AI | [Gemini.list](Gemini.list) | 65 | 61 | 🤖 AI住宅 |  | v2:google-gemini, v2:google-deepmind, bm:Gemini, acl:Gemini.list, vpsd:google-ai, sukka-ai:Google, bm:BardAI, custom |
+| 14 | Gemini / Google AI | [Gemini.list](Gemini.list) | 65 | 62 | 🤖 AI住宅 |  | v2:google-gemini, v2:google-deepmind, bm:Gemini, acl:Gemini.list, vpsd:google-ai, sukka-ai:Google, bm:BardAI, custom |
 | 15 | Grok / xAI | [Grok.list](Grok.list) | 9 | 7 | 🤖 AI住宅 |  | v2:xai, vpsd:x-ai, sukka-ai:Grok, custom |
 | 16 | Cursor | [Cursor.list](Cursor.list) | 8 | 5 | 🤖 AI住宅 |  | v2:cursor, vpsd:cursor, sukka-ai:Cursor, custom |
 | 17 | 其他 AI（Perplexity/Copilot/HuggingFace/Mistral/OpenRouter/Windsurf/Poe/Groq/…） | [AI-Other.list](AI-Other.list) | 90 | 40 | 🤖 AI住宅 |  | vpsd:perplexity, vpsd:copilot, vpsd:huggingface, vpsd:mistral-ai, vpsd:openrouter, vpsd:windsurf, vpsd:poe, vpsd:groq, vpsd:cohere, vpsd:midjourney, vpsd:replit, vpsd:sourcegraph, vpsd:zed, vpsd:augment-code, vpsd:meta-ai, v2:perplexity, v2:github-copilot, v2:huggingface, v2:poe, v2:windsurf, v2:groq, sukka-ai:Perplexity, sukka-ai:POE, sukka-ai:GitHub Copilot, sukka-ai:groq, sukka-ai:OpenRouter AI - Unified Relay, sukka-ai:Windsurf (formerly Codeium), sukka-ai:Meta AI, bm:Copilot, sukka-ai:Cloudflare AI Gateway, sukka-ai:Dify.AI, sukka-ai:Jasper, sukka-ai:OpenArt, sukka-ai:JetBrains AI, custom |
@@ -155,4 +155,4 @@
 | 143 | 小米集团共享 | [CN-XiaoMi.list](CN-XiaoMi.list) | 150 | 157 | DIRECT |  | bm:XiaoMi, v2:xiaomi, v4dep:xiaomi-iot-shared, custom |
 | 144 | 链家/贝壳集团共享 | [CN-Lianjia.list](CN-Lianjia.list) | 0 | 5 | DIRECT |  | v2:lianjia, v4dep:lianjia-shared, custom |
 | 145 | 合合信息集团共享 | [CN-Intsig.list](CN-Intsig.list) | 1 | 5 | DIRECT |  | v2:intsig, v4dep:intsig-shared, custom |
-| 146 | 国内通用基础设施（无法归属单一 App：Sukka domestic/direct、企业内网等） | [CN-Common.list](CN-Common.list) | 679 | 808 | DIRECT |  | v4common, custom |
+| 146 | 国内通用基础设施（无法归属单一 App：Sukka domestic/direct、企业内网等） | [CN-Common.list](CN-Common.list) | 706 | 848 | DIRECT |  | v4common, custom |

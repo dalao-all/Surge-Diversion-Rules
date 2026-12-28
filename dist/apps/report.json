@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25",
+ "built": "2026-12-28",
  "order": [
   "OKX",
   "Binance",
@@ -418,7 +418,7 @@
     "v2:google-deepmind": 61,
     "bm:Gemini": 10,
     "acl:Gemini.list": 10,
-    "vpsd:google-ai": 59,
+    "vpsd:google-ai": 62,
     "sukka-ai:Google": 28,
     "bm:BardAI": 10,
     "custom": 0
@@ -432,8 +432,8 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 24,
-    "DOMAIN-SUFFIX": 39,
+    "DOMAIN": 29,
+    "DOMAIN-SUFFIX": 34,
     "DOMAIN-KEYWORD": 2
    }
   },
@@ -2723,9 +2723,9 @@
   },
   "CN-Common": {
    "name": "国内通用基础设施（无法归属单一 App：Sukka domestic/direct、企业内网等）",
-   "total": 679,
+   "total": 706,
    "per_source_raw": {
-    "v4common": 808,
+    "v4common": 848,
     "custom": 0
    },
    "dropped": {},
@@ -2733,8 +2733,8 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 39,
-    "DOMAIN-SUFFIX": 630,
+    "DOMAIN": 41,
+    "DOMAIN-SUFFIX": 655,
     "DOMAIN-KEYWORD": 9,
     "DOMAIN-WILDCARD": 1
    }
@@ -7260,6 +7260,12 @@
    "reason": "被前序 jd.com 后缀覆盖（死规则）"
   },
   {
+   "rule": "DOMAIN,mirrors.huaweicloud.com",
+   "kept_in": "CN-HuaweiSmartLife",
+   "removed_from": "CN-Common",
+   "reason": "被前序 huaweicloud.com 后缀覆盖（死规则）"
+  },
+  {
    "rule": "DOMAIN,mtrace.amap.com",
    "kept_in": "CN-GaoDe",
    "removed_from": "CN-Common",
@@ -7350,10 +7356,52 @@
    "reason": "被前序 kskwai.com 后缀覆盖（死规则）"
   },
   {
+   "rule": "DOMAIN-SUFFIX,adcdownload.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,appldnld.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,cds.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,cdsassets.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
+  },
+  {
    "rule": "DOMAIN-SUFFIX,cnspeedtest.cn",
    "kept_in": "CN-Common",
    "removed_from": null,
    "reason": "国内条目含海外 App 关键词 speedtest（配置中会先命中 Speedtest，保留在国内表并报告）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,devstreaming-cdn.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,download.developer.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,iosapps.itunes.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
   },
   {
    "rule": "DOMAIN-SUFFIX,lcdn-locator.apple.com",
@@ -7366,6 +7414,24 @@
    "kept_in": "CN-Tencent",
    "removed_from": "CN-Common",
    "reason": "被前序 qq.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,mesu.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,oscdn.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,osxapps.itunes.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
   },
   {
    "rule": "DOMAIN-SUFFIX,speedtest.co",
@@ -7384,6 +7450,18 @@
    "kept_in": "CN-Common",
    "removed_from": null,
    "reason": "国内条目含海外 App 关键词 speedtest（配置中会先命中 Speedtest，保留在国内表并报告）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,swcdn.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,swdist.apple.com",
+   "kept_in": "CN-Apple",
+   "removed_from": "CN-Common",
+   "reason": "被前序 apple.com 后缀覆盖（死规则）"
   }
  ],
  "warnings": [
