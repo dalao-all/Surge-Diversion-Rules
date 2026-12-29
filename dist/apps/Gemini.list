@@ -1,9 +1,9 @@
 # NAME: Gemini — Gemini / Google AI
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-28
+# BUILT: 2026-12-29
 # SUGGESTED POLICY: 美国家宽
 # SOURCES: v2:google-gemini | v2:google-deepmind | bm:Gemini | acl:Gemini.list | vpsd:google-ai | sukka-ai:Google | bm:BardAI | custom
-# COUNT: DOMAIN=29 DOMAIN-SUFFIX=34 DOMAIN-KEYWORD=2 TOTAL=65
+# COUNT: DOMAIN=30 DOMAIN-SUFFIX=35 DOMAIN-KEYWORD=2 TOTAL=67
 # NOTE: 只收 Gemini/AI Studio/DeepMind 专属主机；google.com 等通用后缀归 Google
 DOMAIN,aicode.clients.google.com
 DOMAIN,alkalicore-pa.clients.google.com
@@ -33,6 +33,7 @@ DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gemma.ai
@@ -48,6 +49,7 @@ DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,notebook.google.com
 DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,opal.google.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com

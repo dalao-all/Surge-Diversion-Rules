@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "order": [
   "OKX",
   "Binance",
@@ -412,13 +412,13 @@
   },
   "Gemini": {
    "name": "Gemini / Google AI",
-   "total": 65,
+   "total": 67,
    "per_source_raw": {
-    "v2:google-gemini": 61,
-    "v2:google-deepmind": 61,
+    "v2:google-gemini": 63,
+    "v2:google-deepmind": 63,
     "bm:Gemini": 10,
     "acl:Gemini.list": 10,
-    "vpsd:google-ai": 62,
+    "vpsd:google-ai": 64,
     "sukka-ai:Google": 28,
     "bm:BardAI": 10,
     "custom": 0
@@ -432,8 +432,8 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 29,
-    "DOMAIN-SUFFIX": 34,
+    "DOMAIN": 30,
+    "DOMAIN-SUFFIX": 35,
     "DOMAIN-KEYWORD": 2
    }
   },
@@ -562,9 +562,9 @@
   },
   "YouTube": {
    "name": "YouTube",
-   "total": 180,
+   "total": 195,
    "per_source_raw": {
-    "v2:youtube": 177,
+    "v2:youtube": 192,
     "bm:YouTube": 178,
     "bm:YouTubeMusic": 1,
     "acl:YouTube.list": 13,
@@ -582,8 +582,8 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 1,
-    "DOMAIN-SUFFIX": 178,
+    "DOMAIN": 2,
+    "DOMAIN-SUFFIX": 192,
     "DOMAIN-KEYWORD": 1
    }
   },
@@ -591,7 +591,7 @@
    "name": "Google（搜索/Chrome/Gmail/地图/云端硬盘/Play/FCM/Authenticator）",
    "total": 735,
    "per_source_raw": {
-    "v2:google": 958,
+    "v2:google": 975,
     "bm:Google": 695,
     "bm:GoogleDrive": 5,
     "bm:GoogleEarth": 16,
@@ -780,7 +780,7 @@
    "name": "Telegram",
    "total": 47,
    "per_source_raw": {
-    "v2:telegram": 21,
+    "v2:telegram": 22,
     "bm:Telegram": 40,
     "acl:Telegram.list": 14,
     "bm:TelegramNL": 5,
@@ -3192,6 +3192,12 @@
    "reason": "完全重复，归优先级更高的 App"
   },
   {
+   "rule": "DOMAIN-SUFFIX,youtube.co.it",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
    "rule": "DOMAIN-SUFFIX,youtube.co.jp",
    "kept_in": "YouTube",
    "removed_from": "Google",
@@ -3216,7 +3222,31 @@
    "reason": "完全重复，归优先级更高的 App"
   },
   {
+   "rule": "DOMAIN-SUFFIX,youtube.co.me",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,youtube.co.ni",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,youtube.co.nl",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
    "rule": "DOMAIN-SUFFIX,youtube.co.nz",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,youtube.co.rs",
    "kept_in": "YouTube",
    "removed_from": "Google",
    "reason": "完全重复，归优先级更高的 App"
@@ -3324,6 +3354,12 @@
    "reason": "完全重复，归优先级更高的 App"
   },
   {
+   "rule": "DOMAIN-SUFFIX,youtube.com.cy",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
    "rule": "DOMAIN-SUFFIX,youtube.com.do",
    "kept_in": "YouTube",
    "removed_from": "Google",
@@ -3397,6 +3433,12 @@
   },
   {
    "rule": "DOMAIN-SUFFIX,youtube.com.jo",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,youtube.com.kh",
    "kept_in": "YouTube",
    "removed_from": "Google",
    "reason": "完全重复，归优先级更高的 App"
@@ -3594,6 +3636,12 @@
    "reason": "完全重复，归优先级更高的 App"
   },
   {
+   "rule": "DOMAIN-SUFFIX,youtube.ec",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
    "rule": "DOMAIN-SUFFIX,youtube.ee",
    "kept_in": "YouTube",
    "removed_from": "Google",
@@ -3642,6 +3690,12 @@
    "reason": "完全重复，归优先级更高的 App"
   },
   {
+   "rule": "DOMAIN-SUFFIX,youtube.hn",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
    "rule": "DOMAIN-SUFFIX,youtube.hr",
    "kept_in": "YouTube",
    "removed_from": "Google",
@@ -3649,6 +3703,12 @@
   },
   {
    "rule": "DOMAIN-SUFFIX,youtube.hu",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,youtube.id",
    "kept_in": "YouTube",
    "removed_from": "Google",
    "reason": "完全重复，归优先级更高的 App"
@@ -3709,6 +3769,12 @@
   },
   {
    "rule": "DOMAIN-SUFFIX,youtube.la",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,youtube.li",
    "kept_in": "YouTube",
    "removed_from": "Google",
    "reason": "完全重复，归优先级更高的 App"
@@ -3960,6 +4026,12 @@
    "reason": "完全重复，归优先级更高的 App"
   },
   {
+   "rule": "DOMAIN-SUFFIX,youtubebrandcast.com",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
    "rule": "DOMAIN-SUFFIX,youtubeeducation.com",
    "kept_in": "YouTube",
    "removed_from": "Google",
@@ -4021,6 +4093,18 @@
   },
   {
    "rule": "DOMAIN-SUFFIX,youtubemobilesupport.com",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,youtubemusic.com",
+   "kept_in": "YouTube",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,youtubetv.com",
    "kept_in": "YouTube",
    "removed_from": "Google",
    "reason": "完全重复，归优先级更高的 App"
