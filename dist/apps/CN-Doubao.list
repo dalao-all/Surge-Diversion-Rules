@@ -1,9 +1,9 @@
 # NAME: CN-Doubao — 豆包
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-29
+# BUILT: 2026-12-30
 # SUGGESTED POLICY: DIRECT
 # SOURCES: v2:doubao | v4own | custom
-# COUNT: DOMAIN-SUFFIX=36 TOTAL=36
+# COUNT: DOMAIN-SUFFIX=37 TOTAL=37
 # V4 APPS: CN052 豆包
 # FAMILY: 与同集团其它 App 共用的域名在 CN-ByteDance
 # NOTE: 国内 App；v2fly 仅取非 @!cn 条目
@@ -41,5 +41,6 @@ DOMAIN-SUFFIX,coze.email
 DOMAIN-SUFFIX,api-building.fun
 DOMAIN-SUFFIX,building.fun
 DOMAIN-SUFFIX,dbbuilding.fun
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,cozeapp.net
 DOMAIN-SUFFIX,coze.site

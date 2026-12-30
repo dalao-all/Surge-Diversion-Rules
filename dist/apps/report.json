@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29",
+ "built": "2026-12-30",
  "order": [
   "OKX",
   "Binance",
@@ -412,13 +412,13 @@
   },
   "Gemini": {
    "name": "Gemini / Google AI",
-   "total": 67,
+   "total": 71,
    "per_source_raw": {
-    "v2:google-gemini": 63,
-    "v2:google-deepmind": 63,
+    "v2:google-gemini": 64,
+    "v2:google-deepmind": 64,
     "bm:Gemini": 10,
     "acl:Gemini.list": 10,
-    "vpsd:google-ai": 64,
+    "vpsd:google-ai": 68,
     "sukka-ai:Google": 28,
     "bm:BardAI": 10,
     "custom": 0
@@ -426,14 +426,14 @@
    "dropped": {
     "exclude": 2,
     "泛关键词(keyword_denylist)": 4,
-    "不支持的类型/非法": 4
+    "不支持的类型/非法": 6
    },
    "dead_by_protect_cn": [],
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 30,
-    "DOMAIN-SUFFIX": 35,
+    "DOMAIN": 33,
+    "DOMAIN-SUFFIX": 36,
     "DOMAIN-KEYWORD": 2
    }
   },
@@ -591,7 +591,7 @@
    "name": "Google（搜索/Chrome/Gmail/地图/云端硬盘/Play/FCM/Authenticator）",
    "total": 735,
    "per_source_raw": {
-    "v2:google": 975,
+    "v2:google": 976,
     "bm:Google": 695,
     "bm:GoogleDrive": 5,
     "bm:GoogleEarth": 16,
@@ -624,7 +624,7 @@
    "name": "TikTok（国际版）",
    "total": 69,
    "per_source_raw": {
-    "v2:tiktok": 39,
+    "v2:tiktok": 41,
     "bm:TikTok": 34,
     "acl:TikTok.list": 10,
     "sukka-stream:TikTok": 13,
@@ -885,9 +885,9 @@
   },
   "GitHub": {
    "name": "GitHub",
-   "total": 61,
+   "total": 41,
    "per_source_raw": {
-    "v2:github": 66,
+    "v2:github": 46,
     "bm:GitHub": 31,
     "acl:Github.list": 6,
     "sukka-gl:GitHub": 14,
@@ -900,7 +900,7 @@
    ],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN": 25,
+    "DOMAIN": 5,
     "DOMAIN-SUFFIX": 35,
     "DOMAIN-KEYWORD": 1
    }
@@ -1843,10 +1843,10 @@
   },
   "CN-Doubao": {
    "name": "豆包",
-   "total": 36,
+   "total": 37,
    "per_source_raw": {
-    "v2:doubao": 33,
-    "v4own": 38,
+    "v2:doubao": 34,
+    "v4own": 39,
     "custom": 0
    },
    "dropped": {},
@@ -1854,7 +1854,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN-SUFFIX": 36
+    "DOMAIN-SUFFIX": 37
    }
   },
   "CN-Qwen": {
@@ -2560,10 +2560,10 @@
   },
   "CN-Tencent": {
    "name": "腾讯集团共享（QQ/王者/掌盟/ima/Marvis 等共用）",
-   "total": 2581,
+   "total": 2583,
    "per_source_raw": {
     "bm:Tencent": 20,
-    "v2:tencent": 561,
+    "v2:tencent": 563,
     "v4dep:tencent-shared": 2498,
     "custom": 0
    },
@@ -2574,7 +2574,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN-SUFFIX": 2561,
+    "DOMAIN-SUFFIX": 2563,
     "IP-CIDR": 20
    }
   },
@@ -2583,7 +2583,7 @@
    "total": 843,
    "per_source_raw": {
     "bm:ByteDance": 371,
-    "v2:bytedance": 865,
+    "v2:bytedance": 866,
     "v4dep:bytedance-cn-shared": 371,
     "custom": 0
    },
@@ -2603,7 +2603,7 @@
    "total": 1340,
    "per_source_raw": {
     "bm:Alibaba": 57,
-    "v2:alibaba": 343,
+    "v2:alibaba": 345,
     "v4dep:alibaba-shared": 1263,
     "custom": 0
    },
@@ -3007,6 +3007,12 @@
   },
   {
    "rule": "DOMAIN-SUFFIX,g.ai",
+   "kept_in": "Gemini",
+   "removed_from": "Google",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,google.ai",
    "kept_in": "Gemini",
    "removed_from": "Google",
    "reason": "完全重复，归优先级更高的 App"
@@ -5532,6 +5538,12 @@
    "reason": "完全重复，归优先级更高的 App"
   },
   {
+   "rule": "DOMAIN-SUFFIX,doubao.link",
+   "kept_in": "CN-Doubao",
+   "removed_from": "CN-ByteDance",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
    "rule": "DOMAIN-SUFFIX,doubaoapps.com",
    "kept_in": "CN-Doubao",
    "removed_from": "CN-ByteDance",
@@ -7562,6 +7574,7 @@
   "v2fly netflix regexp 跳过: (^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
   "v2fly netflix regexp 跳过: (^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
   "v2fly netflix regexp 跳过: (^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+  "v2fly github regexp 跳过: ^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
   "v4 App 未映射到任何输出表: {'CN131': 6}"
  ],
  "cn_ads_dropped": [

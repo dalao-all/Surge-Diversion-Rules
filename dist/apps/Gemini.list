@@ -1,10 +1,11 @@
 # NAME: Gemini — Gemini / Google AI
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-29
+# BUILT: 2026-12-30
 # SUGGESTED POLICY: 美国家宽
 # SOURCES: v2:google-gemini | v2:google-deepmind | bm:Gemini | acl:Gemini.list | vpsd:google-ai | sukka-ai:Google | bm:BardAI | custom
-# COUNT: DOMAIN=30 DOMAIN-SUFFIX=35 DOMAIN-KEYWORD=2 TOTAL=67
+# COUNT: DOMAIN=33 DOMAIN-SUFFIX=36 DOMAIN-KEYWORD=2 TOTAL=71
 # NOTE: 只收 Gemini/AI Studio/DeepMind 专属主机；google.com 等通用后缀归 Google
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 DOMAIN,aicode.clients.google.com
 DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
@@ -28,15 +29,18 @@ DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN,stitch.googleapis.com
+DOMAIN,lh3.googleusercontent.com
 DOMAIN,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,antigravity.google.com

@@ -1,6 +1,6 @@
 # 按 App 规则集（dist/apps）
 
-构建日期：2026-12-29。每个 App 一个文件，内容为多个上游同名规则的并集（去重、剔除国内共用域名、跨 App 冲突按优先级归属）。
+构建日期：2026-12-30。每个 App 一个文件，内容为多个上游同名规则的并集（去重、剔除国内共用域名、跨 App 冲突按优先级归属）。
 
 引用格式：`RULE-SET,https://raw.githubusercontent.com/dalao-all/Surge-Diversion-Rules/main/dist/apps/<App>.list,<策略>`
 
@@ -23,15 +23,15 @@
 | 11 | AI 通用依赖（验证码/风控/特性开关/登录） | [AI-Common.list](AI-Common.list) | 30 | 7 | 🤖 AI住宅 |  | repo-custom:reviewed-ai-auth, repo-custom:ai-login-endpoints, repo-custom:ai-challenge, repo-custom:ai-featureflags, custom |
 | 12 | Claude | [Claude.list](Claude.list) | 44 | 36 | 🤖 AI住宅 |  | v2:anthropic, bm:Claude, acl:Claude.list, acl:ClaudeAI.list, vpsd:anthropic, xiaolai:anthropic, sukka-ai:Anthropic / Claude, bm:Anthropic, custom |
 | 13 | ChatGPT / OpenAI | [ChatGPT.list](ChatGPT.list) | 34 | 44 | 🤖 AI住宅 |  | v2:openai, bm:OpenAI, acl:OpenAi.list, vpsd:openai, sukka-ai:OpenAI / ChatGPT, custom |
-| 14 | Gemini / Google AI | [Gemini.list](Gemini.list) | 67 | 64 | 🤖 AI住宅 |  | v2:google-gemini, v2:google-deepmind, bm:Gemini, acl:Gemini.list, vpsd:google-ai, sukka-ai:Google, bm:BardAI, custom |
+| 14 | Gemini / Google AI | [Gemini.list](Gemini.list) | 71 | 68 | 🤖 AI住宅 |  | v2:google-gemini, v2:google-deepmind, bm:Gemini, acl:Gemini.list, vpsd:google-ai, sukka-ai:Google, bm:BardAI, custom |
 | 15 | Grok / xAI | [Grok.list](Grok.list) | 9 | 7 | 🤖 AI住宅 |  | v2:xai, vpsd:x-ai, sukka-ai:Grok, custom |
 | 16 | Cursor | [Cursor.list](Cursor.list) | 8 | 5 | 🤖 AI住宅 |  | v2:cursor, vpsd:cursor, sukka-ai:Cursor, custom |
 | 17 | 其他 AI（Perplexity/Copilot/HuggingFace/Mistral/OpenRouter/Windsurf/Poe/Groq/…） | [AI-Other.list](AI-Other.list) | 90 | 40 | 🤖 AI住宅 |  | vpsd:perplexity, vpsd:copilot, vpsd:huggingface, vpsd:mistral-ai, vpsd:openrouter, vpsd:windsurf, vpsd:poe, vpsd:groq, vpsd:cohere, vpsd:midjourney, vpsd:replit, vpsd:sourcegraph, vpsd:zed, vpsd:augment-code, vpsd:meta-ai, v2:perplexity, v2:github-copilot, v2:huggingface, v2:poe, v2:windsurf, v2:groq, sukka-ai:Perplexity, sukka-ai:POE, sukka-ai:GitHub Copilot, sukka-ai:groq, sukka-ai:OpenRouter AI - Unified Relay, sukka-ai:Windsurf (formerly Codeium), sukka-ai:Meta AI, bm:Copilot, sukka-ai:Cloudflare AI Gateway, sukka-ai:Dify.AI, sukka-ai:Jasper, sukka-ai:OpenArt, sukka-ai:JetBrains AI, custom |
 | 18 | Notion | [Notion.list](Notion.list) | 9 | 7 | 🤖 AI住宅 |  | v2:notion, bm:Notion, custom |
 | 19 | IP 检测站点 | [IPCheck.list](IPCheck.list) | 9 | 0 | 🤖 AI住宅 |  | custom |
 | 20 | YouTube | [YouTube.list](YouTube.list) | 195 | 192 | 📺 YouTube |  | v2:youtube, bm:YouTube, bm:YouTubeMusic, acl:YouTube.list, acl:YouTubeMusic.list, sukka-stream:YouTube, sukka-stream:YouTube Music, custom |
-| 21 | Google（搜索/Chrome/Gmail/地图/云端硬盘/Play/FCM/Authenticator） | [Google.list](Google.list) | 735 | 975 | 🤖 AI住宅 |  | v2:google, bm:Google, bm:GoogleDrive, bm:GoogleEarth, bm:GoogleFCM, acl:Google.list, acl:GoogleFCM.list, acl:GoogleEarth.list, sukka-global:GOOGLE, sukka-gl:Google, bm:GoogleSearch, bm:GoogleVoice, custom |
-| 22 | TikTok（国际版） | [TikTok.list](TikTok.list) | 69 | 39 | 🎵 TikTok |  | v2:tiktok, bm:TikTok, acl:TikTok.list, sukka-stream:TikTok, custom |
+| 21 | Google（搜索/Chrome/Gmail/地图/云端硬盘/Play/FCM/Authenticator） | [Google.list](Google.list) | 735 | 976 | 🤖 AI住宅 |  | v2:google, bm:Google, bm:GoogleDrive, bm:GoogleEarth, bm:GoogleFCM, acl:Google.list, acl:GoogleFCM.list, acl:GoogleEarth.list, sukka-global:GOOGLE, sukka-gl:Google, bm:GoogleSearch, bm:GoogleVoice, custom |
+| 22 | TikTok（国际版） | [TikTok.list](TikTok.list) | 69 | 41 | 🎵 TikTok |  | v2:tiktok, bm:TikTok, acl:TikTok.list, sukka-stream:TikTok, custom |
 | 23 | WhatsApp | [WhatsApp.list](WhatsApp.list) | 13 | 11 | 💬 WhatsApp |  | v2:whatsapp, bm:Whatsapp, acl:Whatsapp.list, custom |
 | 24 | Instagram | [Instagram.list](Instagram.list) | 74 | 72 | 📘 Meta |  | v2:instagram, bm:Instagram, acl:Instagram.list, custom |
 | 25 | Threads | [Threads.list](Threads.list) | 2 | 2 | 📘 Meta |  | v2:threads, bm:Threads, custom |
@@ -43,7 +43,7 @@
 | 31 | Discord | [Discord.list](Discord.list) | 29 | 29 | 🎮 Discord |  | v2:discord, bm:Discord, acl:Discord.list, sukka-gl:Discord, custom |
 | 32 | Viki | [Viki.list](Viki.list) | 7 | 7 | 🎬 流媒体 |  | bm:Viki, custom |
 | 33 | Bilibili 国际版 | [BilibiliIntl.list](BilibiliIntl.list) | 7 | 4 | 🎬 流媒体 |  | sukka-stream:Bilibili International, bm:BiliBiliIntl, custom |
-| 34 | GitHub | [GitHub.list](GitHub.list) | 61 | 66 | 🌍 国际网络 |  | v2:github, bm:GitHub, acl:Github.list, sukka-gl:GitHub, custom |
+| 34 | GitHub | [GitHub.list](GitHub.list) | 41 | 46 | 🌍 国际网络 |  | v2:github, bm:GitHub, acl:Github.list, sukka-gl:GitHub, custom |
 | 35 | Obsidian | [Obsidian.list](Obsidian.list) | 1 | 1 | 🌍 国际网络 |  | repo-custom:app-INT022, custom |
 | 36 | DejaVocab | [DejaVocab.list](DejaVocab.list) | 1 | 1 | 🌍 国际网络 |  | repo-custom:app-INT023, custom |
 | 37 | Sanas | [Sanas.list](Sanas.list) | 1 | 2 | 🌍 国际网络 |  | repo-custom:app-INT025, custom |
@@ -100,7 +100,7 @@
 | 88 | 省钱快报 | [CN-ShengQian.list](CN-ShengQian.list) | 5 | 5 | DIRECT | CN048 省钱快报 | v4own, custom |
 | 89 | 高德地图 | [CN-GaoDe.list](CN-GaoDe.list) | 9 | 11 | DIRECT | CN049 高德地图 | bm:GaoDe, v4own, custom |
 | 90 | DeepSeek | [CN-DeepSeek.list](CN-DeepSeek.list) | 2 | 6 | DIRECT | CN051 DeepSeek | v2:deepseek, v4own, custom |
-| 91 | 豆包 | [CN-Doubao.list](CN-Doubao.list) | 36 | 38 | DIRECT | CN052 豆包 | v2:doubao, v4own, custom |
+| 91 | 豆包 | [CN-Doubao.list](CN-Doubao.list) | 37 | 39 | DIRECT | CN052 豆包 | v2:doubao, v4own, custom |
 | 92 | 千问 | [CN-Qwen.list](CN-Qwen.list) | 9 | 9 | DIRECT | CN053 千问 | v4own, custom |
 | 93 | ima | [CN-ima.list](CN-ima.list) | 3 | 4 | DIRECT | CN054 ima | v4own, custom |
 | 94 | TRAE | [CN-TRAE.list](CN-TRAE.list) | 16 | 19 | DIRECT | CN055 TRAE | v2:trae, v4own, custom |
@@ -146,8 +146,8 @@
 | 134 | Apple 健身 | [CN-FitnessPlus.list](CN-FitnessPlus.list) | 3 | 3 | DIRECT | CN085 健身 | v4own, custom |
 | 135 | iTunes Store | [CN-iTunesStore.list](CN-iTunesStore.list) | 46 | 46 | DIRECT | CN128 iTunes Store | v4own, custom |
 | 136 | Apple 系统 App 与基础服务（地图/电话/信息/照片/日历/邮件/备忘录/提醒/天气/健康/钱包/文件/设置/App Store/Watch/家庭/Numbers/翻译/语音备忘录/密码/图书/快捷指令/股市/FaceTime/支持/反馈/Apple Store/提示/无边记/手记/预览/相机/计算器/指南针/测距仪/放大器） | [CN-Apple.list](CN-Apple.list) | 19 | 155 | DIRECT | CN050 地图、CN067 电话、CN068 信息、CN069 Safari浏览器、CN070 照片、CN071 相机、CN072 日历、CN073 邮件、CN074 备忘录、CN075 提醒事项、CN076 天气、CN077 健康、CN078 钱包、CN079 计算器、CN080 文件、CN081 设置、CN082 App Store、CN083 Watch、CN089 家庭、CN090 Numbers表格、CN092 翻译、CN112 语音备忘录、CN113 指南针、CN114 测距仪、CN115 放大器、CN116 密码、CN117 图书、CN118 快捷指令、CN119 股市、CN120 FaceTime通话、CN121 支持、CN122 反馈、CN123 Apple Store、CN125 提示、CN126 无边记、CN127 手记、CN129 预览 | v4dep:apple-account, v4dep:apple-apns, v4dep:apple-feedback, v4dep:apple-icloud, v4dep:apple-maps, v4dep:apple-pki, v4dep:apple-search, v4dep:apple-store, v4dep:apple-update, v4own, custom |
-| 137 | 腾讯集团共享（QQ/王者/掌盟/ima/Marvis 等共用） | [CN-Tencent.list](CN-Tencent.list) | 2581 | 2498 | DIRECT |  | bm:Tencent, v2:tencent, v4dep:tencent-shared, custom |
-| 138 | 字节跳动集团共享（剪映等共用） | [CN-ByteDance.list](CN-ByteDance.list) | 843 | 865 | DIRECT |  | bm:ByteDance, v2:bytedance, v4dep:bytedance-cn-shared, custom |
+| 137 | 腾讯集团共享（QQ/王者/掌盟/ima/Marvis 等共用） | [CN-Tencent.list](CN-Tencent.list) | 2583 | 2498 | DIRECT |  | bm:Tencent, v2:tencent, v4dep:tencent-shared, custom |
+| 138 | 字节跳动集团共享（剪映等共用） | [CN-ByteDance.list](CN-ByteDance.list) | 843 | 866 | DIRECT |  | bm:ByteDance, v2:bytedance, v4dep:bytedance-cn-shared, custom |
 | 139 | 阿里集团共享（淘宝/淘票票/1688/一淘/千问等共用） | [CN-Alibaba.list](CN-Alibaba.list) | 1340 | 1263 | DIRECT |  | bm:Alibaba, v2:alibaba, v4dep:alibaba-shared, custom |
 | 140 | 网易集团共享 | [CN-NetEase.list](CN-NetEase.list) | 133 | 146 | DIRECT |  | bm:NetEase, v2:netease, v4dep:netease-shared, custom |
 | 141 | 新浪集团共享 | [CN-Sina.list](CN-Sina.list) | 99 | 108 | DIRECT |  | bm:Sina, v2:sina, v4dep:sina-shared, custom |

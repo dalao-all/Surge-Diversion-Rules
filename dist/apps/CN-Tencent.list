@@ -1,9 +1,9 @@
 # NAME: CN-Tencent — 腾讯集团共享（QQ/王者/掌盟/ima/Marvis 等共用）
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-29
+# BUILT: 2026-12-30
 # SUGGESTED POLICY: DIRECT
 # SOURCES: bm:Tencent | v2:tencent | v4dep:tencent-shared | custom
-# COUNT: DOMAIN-SUFFIX=2561 IP-CIDR=20 TOTAL=2581
+# COUNT: DOMAIN-SUFFIX=2563 IP-CIDR=20 TOTAL=2583
 # NOTE: 国内 App；v2fly 仅取非 @!cn 条目
 DOMAIN-SUFFIX,fsight.ai
 DOMAIN-SUFFIX,animate.art
@@ -1639,6 +1639,7 @@ DOMAIN-SUFFIX,tencentcloudga030.com
 DOMAIN-SUFFIX,tencentcloudipv6.com
 DOMAIN-SUFFIX,tencentcloudlab.com
 DOMAIN-SUFFIX,tencentcloudlive.com
+DOMAIN-SUFFIX,tencentcloudmaas.com
 DOMAIN-SUFFIX,tencentcloudmarket.com
 DOMAIN-SUFFIX,tencentcloudmq.com
 DOMAIN-SUFFIX,tencentcloudns.com
@@ -1689,6 +1690,7 @@ DOMAIN-SUFFIX,tencentlegalservices.com
 DOMAIN-SUFFIX,tencentlink.com
 DOMAIN-SUFFIX,tencentlkfz.com
 DOMAIN-SUFFIX,tencentlog.com
+DOMAIN-SUFFIX,tencentmaas.com
 DOMAIN-SUFFIX,tencentmdb.com
 DOMAIN-SUFFIX,tencentmeeting.com
 DOMAIN-SUFFIX,tencentmfa.com
