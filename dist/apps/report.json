@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "order": [
   "OKX",
   "Binance",
@@ -589,9 +589,9 @@
   },
   "Google": {
    "name": "Google（搜索/Chrome/Gmail/地图/云端硬盘/Play/FCM/Authenticator）",
-   "total": 735,
+   "total": 736,
    "per_source_raw": {
-    "v2:google": 976,
+    "v2:google": 977,
     "bm:Google": 695,
     "bm:GoogleDrive": 5,
     "bm:GoogleEarth": 16,
@@ -614,7 +614,7 @@
    "kept_overlap_cn_custom": [],
    "count": {
     "DOMAIN": 1,
-    "DOMAIN-SUFFIX": 707,
+    "DOMAIN-SUFFIX": 708,
     "DOMAIN-KEYWORD": 6,
     "IP-CIDR": 20,
     "IP-CIDR6": 1
@@ -2600,10 +2600,10 @@
   },
   "CN-Alibaba": {
    "name": "阿里集团共享（淘宝/淘票票/1688/一淘/千问等共用）",
-   "total": 1340,
+   "total": 1341,
    "per_source_raw": {
     "bm:Alibaba": 57,
-    "v2:alibaba": 345,
+    "v2:alibaba": 346,
     "v4dep:alibaba-shared": 1263,
     "custom": 0
    },
@@ -2614,7 +2614,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN-SUFFIX": 1286,
+    "DOMAIN-SUFFIX": 1287,
     "IP-CIDR": 53,
     "IP-CIDR6": 1
    }
@@ -2723,9 +2723,9 @@
   },
   "CN-Common": {
    "name": "国内通用基础设施（无法归属单一 App：Sukka domestic/direct、企业内网等）",
-   "total": 706,
+   "total": 709,
    "per_source_raw": {
-    "v4common": 848,
+    "v4common": 851,
     "custom": 0
    },
    "dropped": {},
@@ -2734,7 +2734,7 @@
    "kept_overlap_cn_custom": [],
    "count": {
     "DOMAIN": 41,
-    "DOMAIN-SUFFIX": 655,
+    "DOMAIN-SUFFIX": 658,
     "DOMAIN-KEYWORD": 9,
     "DOMAIN-WILDCARD": 1
    }

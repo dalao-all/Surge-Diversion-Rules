@@ -1,9 +1,9 @@
 # NAME: CN-Common — 国内通用基础设施（无法归属单一 App：Sukka domestic/direct、企业内网等）
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-30
+# BUILT: 2026-12-31
 # SUGGESTED POLICY: DIRECT
 # SOURCES: v4common | custom
-# COUNT: DOMAIN=41 DOMAIN-SUFFIX=655 DOMAIN-KEYWORD=9 DOMAIN-WILDCARD=1 TOTAL=706
+# COUNT: DOMAIN=41 DOMAIN-SUFFIX=658 DOMAIN-KEYWORD=9 DOMAIN-WILDCARD=1 TOTAL=709
 # NOTE: 国内 App；cn.list 中没有任何 App 归属的条目；v2fly 仅取非 @!cn 条目
 DOMAIN,www.intel.cn
 DOMAIN,lv.queniujq.cn
@@ -333,11 +333,14 @@ DOMAIN-SUFFIX,hitv.com
 DOMAIN-SUFFIX,honor.com
 DOMAIN-SUFFIX,huanqiu.com
 DOMAIN-SUFFIX,huaweimobilewifi.com
+DOMAIN-SUFFIX,huazhu.com
 DOMAIN-SUFFIX,hupu.com
 DOMAIN-SUFFIX,huxiu.com
 DOMAIN-SUFFIX,huxiucdn.com
+DOMAIN-SUFFIX,hworld.com
 DOMAIN-SUFFIX,hwwt8.com
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,ibreader.com
 DOMAIN-SUFFIX,ibuscloud.com
 DOMAIN-SUFFIX,iciba.com

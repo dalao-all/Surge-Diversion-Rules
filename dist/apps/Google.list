@@ -1,9 +1,9 @@
 # NAME: Google — Google（搜索/Chrome/Gmail/地图/云端硬盘/Play/FCM/Authenticator）
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-30
+# BUILT: 2026-12-31
 # SUGGESTED POLICY: 美国家宽
 # SOURCES: v2:google | bm:Google | bm:GoogleDrive | bm:GoogleEarth | bm:GoogleFCM | acl:Google.list | acl:GoogleFCM.list | acl:GoogleEarth.list | sukka-global:GOOGLE | sukka-gl:Google | bm:GoogleSearch | bm:GoogleVoice | custom
-# COUNT: DOMAIN=1 DOMAIN-SUFFIX=707 DOMAIN-KEYWORD=6 IP-CIDR=20 IP-CIDR6=1 TOTAL=735
+# COUNT: DOMAIN=1 DOMAIN-SUFFIX=708 DOMAIN-KEYWORD=6 IP-CIDR=20 IP-CIDR6=1 TOTAL=736
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,blogspot.ae
@@ -215,6 +215,7 @@ DOMAIN-SUFFIX,googlee.com
 DOMAIN-SUFFIX,googleearth.com
 DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefinland.com
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googlemashups.com
