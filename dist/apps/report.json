@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "order": [
   "OKX",
   "Binance",
@@ -714,7 +714,7 @@
     "v2:facebook-dev": 44,
     "bm:Facebook": 570,
     "acl:Facebook.list": 7,
-    "sukka-gl:Facebook": 28,
+    "sukka-gl:Facebook": 29,
     "custom": 0
    },
    "dropped": {
@@ -1176,10 +1176,10 @@
   },
   "CN-CITIC": {
    "name": "动卡空间（中信银行）",
-   "total": 18,
+   "total": 20,
    "per_source_raw": {
-    "v2:citic": 14,
-    "v4dep:citic-shared": 17,
+    "v2:citic": 16,
+    "v4dep:citic-shared": 19,
     "v4own": 9,
     "custom": 0
    },
@@ -1188,7 +1188,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN-SUFFIX": 18
+    "DOMAIN-SUFFIX": 20
    }
   },
   "CN-JDFinance": {
@@ -1668,10 +1668,10 @@
   },
   "CN-MeiTuan": {
    "name": "美团",
-   "total": 19,
+   "total": 21,
    "per_source_raw": {
     "bm:MeiTuan": 7,
-    "v2:meituan": 19,
+    "v2:meituan": 21,
     "v4dep:meituan-shared": 7,
     "v4own": 6,
     "custom": 0
@@ -1681,7 +1681,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN-SUFFIX": 19
+    "DOMAIN-SUFFIX": 21
    }
   },
   "CN-DianPing": {
@@ -1938,10 +1938,10 @@
   },
   "CN-XieCheng": {
    "name": "携程旅行",
-   "total": 39,
+   "total": 40,
    "per_source_raw": {
     "bm:XieCheng": 29,
-    "v2:ctrip": 30,
+    "v2:ctrip": 31,
     "v4own": 31,
     "custom": 0
    },
@@ -1950,7 +1950,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN-SUFFIX": 39
+    "DOMAIN-SUFFIX": 40
    }
   },
   "CN-Umetrip": {
@@ -2560,10 +2560,10 @@
   },
   "CN-Tencent": {
    "name": "腾讯集团共享（QQ/王者/掌盟/ima/Marvis 等共用）",
-   "total": 2583,
+   "total": 2584,
    "per_source_raw": {
     "bm:Tencent": 20,
-    "v2:tencent": 563,
+    "v2:tencent": 569,
     "v4dep:tencent-shared": 2498,
     "custom": 0
    },
@@ -2574,7 +2574,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN-SUFFIX": 2563,
+    "DOMAIN-SUFFIX": 2564,
     "IP-CIDR": 20
    }
   },
@@ -2639,10 +2639,10 @@
   },
   "CN-Sina": {
    "name": "新浪集团共享",
-   "total": 99,
+   "total": 100,
    "per_source_raw": {
     "bm:Sina": 108,
-    "v2:sina": 27,
+    "v2:sina": 28,
     "v4dep:sina-shared": 108,
     "custom": 0
    },
@@ -2651,7 +2651,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN-SUFFIX": 99
+    "DOMAIN-SUFFIX": 100
    }
   },
   "CN-Huawei": {
@@ -2673,10 +2673,10 @@
   },
   "CN-XiaoMi": {
    "name": "小米集团共享",
-   "total": 150,
+   "total": 152,
    "per_source_raw": {
     "bm:XiaoMi": 157,
-    "v2:xiaomi": 54,
+    "v2:xiaomi": 56,
     "v4dep:xiaomi-iot-shared": 4,
     "custom": 0
    },
@@ -2687,7 +2687,7 @@
    "removed_overlap_cn": [],
    "kept_overlap_cn_custom": [],
    "count": {
-    "DOMAIN-SUFFIX": 141,
+    "DOMAIN-SUFFIX": 143,
     "IP-CIDR": 9
    }
   },
@@ -4651,6 +4651,12 @@
   },
   {
    "rule": "DOMAIN-SUFFIX,atmeta.com",
+   "kept_in": "AI-Other",
+   "removed_from": "Facebook",
+   "reason": "完全重复，归优先级更高的 App"
+  },
+  {
+   "rule": "DOMAIN-SUFFIX,muse.ai",
    "kept_in": "AI-Other",
    "removed_from": "Facebook",
    "reason": "完全重复，归优先级更高的 App"

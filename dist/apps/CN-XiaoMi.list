@@ -1,9 +1,9 @@
 # NAME: CN-XiaoMi — 小米集团共享
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-31
+# BUILT: 2027-01-01
 # SUGGESTED POLICY: DIRECT
 # SOURCES: bm:XiaoMi | v2:xiaomi | v4dep:xiaomi-iot-shared | custom
-# COUNT: DOMAIN-SUFFIX=141 IP-CIDR=9 TOTAL=150
+# COUNT: DOMAIN-SUFFIX=143 IP-CIDR=9 TOTAL=152
 # NOTE: 国内 App；v2fly 仅取非 @!cn 条目
 DOMAIN-SUFFIX,mi0.cc
 DOMAIN-SUFFIX,mi1.cc
@@ -97,6 +97,7 @@ DOMAIN-SUFFIX,mitalk.com
 DOMAIN-SUFFIX,mitvos.com
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,mixiaojin.com
 DOMAIN-SUFFIX,mixinshe.com
 DOMAIN-SUFFIX,miyun.com
 DOMAIN-SUFFIX,openvela.com
@@ -131,6 +132,7 @@ DOMAIN-SUFFIX,mgslb.net
 DOMAIN-SUFFIX,mi-ae.net
 DOMAIN-SUFFIX,micode.net
 DOMAIN-SUFFIX,mieco.net
+DOMAIN-SUFFIX,mipay.net
 DOMAIN-SUFFIX,misrm.net
 DOMAIN-SUFFIX,mitvos.net
 DOMAIN-SUFFIX,xiaoaiscan.net

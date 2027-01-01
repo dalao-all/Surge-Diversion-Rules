@@ -1,9 +1,9 @@
 # NAME: CN-Sina — 新浪集团共享
 # REPO: https://github.com/dalao-all/Surge-Diversion-Rules
-# BUILT: 2026-12-31
+# BUILT: 2027-01-01
 # SUGGESTED POLICY: DIRECT
 # SOURCES: bm:Sina | v2:sina | v4dep:sina-shared | custom
-# COUNT: DOMAIN-SUFFIX=99 TOTAL=99
+# COUNT: DOMAIN-SUFFIX=100 TOTAL=100
 # NOTE: 国内 App；v2fly 仅取非 @!cn 条目
 DOMAIN-SUFFIX,7g8g.cn
 DOMAIN-SUFFIX,ctws.com.cn
@@ -54,6 +54,7 @@ DOMAIN-SUFFIX,appchizi.com
 DOMAIN-SUFFIX,applinzi.com
 DOMAIN-SUFFIX,appsina.com
 DOMAIN-SUFFIX,dnssina.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,huoxing.com
 DOMAIN-SUFFIX,ilangqu.com
 DOMAIN-SUFFIX,kandian.com

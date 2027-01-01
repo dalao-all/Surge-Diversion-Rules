@@ -1,6 +1,6 @@
 # 按 App 规则集（dist/apps）
 
-构建日期：2026-12-31。每个 App 一个文件，内容为多个上游同名规则的并集（去重、剔除国内共用域名、跨 App 冲突按优先级归属）。
+构建日期：2027-01-01。每个 App 一个文件，内容为多个上游同名规则的并集（去重、剔除国内共用域名、跨 App 冲突按优先级归属）。
 
 引用格式：`RULE-SET,https://raw.githubusercontent.com/dalao-all/Surge-Diversion-Rules/main/dist/apps/<App>.list,<策略>`
 
@@ -60,7 +60,7 @@
 | 48 | 掌上生活（招行信用卡） | [CN-CMBLife.list](CN-CMBLife.list) | 5 | 6 | DIRECT | CN009 掌上生活 | v4own, custom |
 | 49 | 招商银行 | [CN-CMB.list](CN-CMB.list) | 37 | 38 | DIRECT | CN006 招商银行 | bm:CMB, v2:cmb, v4dep:cmb-shared, v4own, custom |
 | 50 | 兴业银行 | [CN-CIB.list](CN-CIB.list) | 7 | 8 | DIRECT | CN007 兴业银行 | v4own, custom |
-| 51 | 动卡空间（中信银行） | [CN-CITIC.list](CN-CITIC.list) | 18 | 17 | DIRECT | CN008 动卡空间 | v2:citic, v4dep:citic-shared, v4own, custom |
+| 51 | 动卡空间（中信银行） | [CN-CITIC.list](CN-CITIC.list) | 20 | 19 | DIRECT | CN008 动卡空间 | v2:citic, v4dep:citic-shared, v4own, custom |
 | 52 | 京东金融 | [CN-JDFinance.list](CN-JDFinance.list) | 5 | 6 | DIRECT | CN010 京东金融 | v4own, custom |
 | 53 | 微信 | [CN-WeChat.list](CN-WeChat.list) | 315 | 336 | DIRECT | CN011 微信 | bm:WeChat, v4own, custom |
 | 54 | QQ | [CN-QQ.list](CN-QQ.list) | 23 | 24 | DIRECT | CN013 QQ | v4own, custom |
@@ -89,7 +89,7 @@
 | 77 | 拼多多 | [CN-Pinduoduo.list](CN-Pinduoduo.list) | 8 | 7 | DIRECT | CN035 拼多多 | bm:Pinduoduo, v2:pinduoduo, v4own, custom |
 | 78 | 闲鱼 | [CN-XianYu.list](CN-XianYu.list) | 20 | 23 | DIRECT | CN036 闲鱼 | bm:XianYu, v4own, custom |
 | 79 | 淘宝闪购（饿了么） | [CN-Eleme.list](CN-Eleme.list) | 22 | 20 | DIRECT | CN038 淘宝闪购 | bm:Eleme, v2:eleme, v4own, custom |
-| 80 | 美团 | [CN-MeiTuan.list](CN-MeiTuan.list) | 19 | 19 | DIRECT | CN037 美团 | bm:MeiTuan, v2:meituan, v4dep:meituan-shared, v4own, custom |
+| 80 | 美团 | [CN-MeiTuan.list](CN-MeiTuan.list) | 21 | 21 | DIRECT | CN037 美团 | bm:MeiTuan, v2:meituan, v4dep:meituan-shared, v4own, custom |
 | 81 | 大众点评 | [CN-DianPing.list](CN-DianPing.list) | 3 | 6 | DIRECT | CN039 大众点评 | v4own, custom |
 | 82 | 盒马 | [CN-HeMa.list](CN-HeMa.list) | 14 | 14 | DIRECT | CN040 盒马 | bm:HeMa, v4own, custom |
 | 83 | 山姆会员商店 | [CN-SamsClub.list](CN-SamsClub.list) | 16 | 10 | DIRECT | CN041 山姆会员商店 | v4dep:walmart-shared, v4own, custom |
@@ -106,7 +106,7 @@
 | 94 | TRAE | [CN-TRAE.list](CN-TRAE.list) | 16 | 19 | DIRECT | CN055 TRAE | v2:trae, v4own, custom |
 | 95 | Marvis | [CN-Marvis.list](CN-Marvis.list) | 4 | 5 | DIRECT | CN056 Marvis | v4own, custom |
 | 96 | 铁路12306 | [CN-12306.list](CN-12306.list) | 16 | 16 | DIRECT | CN057 铁路12306 | bm:12306, v4own, custom |
-| 97 | 携程旅行 | [CN-XieCheng.list](CN-XieCheng.list) | 39 | 31 | DIRECT | CN058 携程旅行 | bm:XieCheng, v2:ctrip, v4own, custom |
+| 97 | 携程旅行 | [CN-XieCheng.list](CN-XieCheng.list) | 40 | 31 | DIRECT | CN058 携程旅行 | bm:XieCheng, v2:ctrip, v4own, custom |
 | 98 | 航旅纵横 | [CN-Umetrip.list](CN-Umetrip.list) | 6 | 6 | DIRECT | CN059 航旅纵横 | v4own, custom |
 | 99 | 哈啰 | [CN-HelloBike.list](CN-HelloBike.list) | 4 | 4 | DIRECT | CN060 哈啰 | v4own, custom |
 | 100 | 天府通 | [CN-TianFuTong.list](CN-TianFuTong.list) | 4 | 4 | DIRECT | CN061 天府通 | v4own, custom |
@@ -146,13 +146,13 @@
 | 134 | Apple 健身 | [CN-FitnessPlus.list](CN-FitnessPlus.list) | 3 | 3 | DIRECT | CN085 健身 | v4own, custom |
 | 135 | iTunes Store | [CN-iTunesStore.list](CN-iTunesStore.list) | 46 | 46 | DIRECT | CN128 iTunes Store | v4own, custom |
 | 136 | Apple 系统 App 与基础服务（地图/电话/信息/照片/日历/邮件/备忘录/提醒/天气/健康/钱包/文件/设置/App Store/Watch/家庭/Numbers/翻译/语音备忘录/密码/图书/快捷指令/股市/FaceTime/支持/反馈/Apple Store/提示/无边记/手记/预览/相机/计算器/指南针/测距仪/放大器） | [CN-Apple.list](CN-Apple.list) | 19 | 155 | DIRECT | CN050 地图、CN067 电话、CN068 信息、CN069 Safari浏览器、CN070 照片、CN071 相机、CN072 日历、CN073 邮件、CN074 备忘录、CN075 提醒事项、CN076 天气、CN077 健康、CN078 钱包、CN079 计算器、CN080 文件、CN081 设置、CN082 App Store、CN083 Watch、CN089 家庭、CN090 Numbers表格、CN092 翻译、CN112 语音备忘录、CN113 指南针、CN114 测距仪、CN115 放大器、CN116 密码、CN117 图书、CN118 快捷指令、CN119 股市、CN120 FaceTime通话、CN121 支持、CN122 反馈、CN123 Apple Store、CN125 提示、CN126 无边记、CN127 手记、CN129 预览 | v4dep:apple-account, v4dep:apple-apns, v4dep:apple-feedback, v4dep:apple-icloud, v4dep:apple-maps, v4dep:apple-pki, v4dep:apple-search, v4dep:apple-store, v4dep:apple-update, v4own, custom |
-| 137 | 腾讯集团共享（QQ/王者/掌盟/ima/Marvis 等共用） | [CN-Tencent.list](CN-Tencent.list) | 2583 | 2498 | DIRECT |  | bm:Tencent, v2:tencent, v4dep:tencent-shared, custom |
+| 137 | 腾讯集团共享（QQ/王者/掌盟/ima/Marvis 等共用） | [CN-Tencent.list](CN-Tencent.list) | 2584 | 2498 | DIRECT |  | bm:Tencent, v2:tencent, v4dep:tencent-shared, custom |
 | 138 | 字节跳动集团共享（剪映等共用） | [CN-ByteDance.list](CN-ByteDance.list) | 843 | 866 | DIRECT |  | bm:ByteDance, v2:bytedance, v4dep:bytedance-cn-shared, custom |
 | 139 | 阿里集团共享（淘宝/淘票票/1688/一淘/千问等共用） | [CN-Alibaba.list](CN-Alibaba.list) | 1341 | 1263 | DIRECT |  | bm:Alibaba, v2:alibaba, v4dep:alibaba-shared, custom |
 | 140 | 网易集团共享 | [CN-NetEase.list](CN-NetEase.list) | 133 | 146 | DIRECT |  | bm:NetEase, v2:netease, v4dep:netease-shared, custom |
-| 141 | 新浪集团共享 | [CN-Sina.list](CN-Sina.list) | 99 | 108 | DIRECT |  | bm:Sina, v2:sina, v4dep:sina-shared, custom |
+| 141 | 新浪集团共享 | [CN-Sina.list](CN-Sina.list) | 100 | 108 | DIRECT |  | bm:Sina, v2:sina, v4dep:sina-shared, custom |
 | 142 | 华为集团共享 | [CN-Huawei.list](CN-Huawei.list) | 349 | 299 | DIRECT |  | bm:Huawei, v2:huawei, v4dep:huawei-shared, custom |
-| 143 | 小米集团共享 | [CN-XiaoMi.list](CN-XiaoMi.list) | 150 | 157 | DIRECT |  | bm:XiaoMi, v2:xiaomi, v4dep:xiaomi-iot-shared, custom |
+| 143 | 小米集团共享 | [CN-XiaoMi.list](CN-XiaoMi.list) | 152 | 157 | DIRECT |  | bm:XiaoMi, v2:xiaomi, v4dep:xiaomi-iot-shared, custom |
 | 144 | 链家/贝壳集团共享 | [CN-Lianjia.list](CN-Lianjia.list) | 0 | 5 | DIRECT |  | v2:lianjia, v4dep:lianjia-shared, custom |
 | 145 | 合合信息集团共享 | [CN-Intsig.list](CN-Intsig.list) | 1 | 5 | DIRECT |  | v2:intsig, v4dep:intsig-shared, custom |
 | 146 | 国内通用基础设施（无法归属单一 App：Sukka domestic/direct、企业内网等） | [CN-Common.list](CN-Common.list) | 709 | 851 | DIRECT |  | v4common, custom |
